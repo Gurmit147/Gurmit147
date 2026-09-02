@@ -9,15 +9,15 @@
 </h1>
 
 <h3 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=00FF7F&center=true&vCenter=true&width=600;lines=💻+AI-Driven+Developer;🚀+Innovator+%26+Creator;🏆+Award-Winning+Student;🤖+Computer+Vision+Enthusiast" />
+  <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=2ECC40&center=true&vCenter=true&width=600;lines=💻+AI-Driven+Developer;🚀+Innovator+%26+Creator;🏆+Award-Winning+Student;🤖+Computer+Vision+Enthusiast" />
 </h3>
 
 <!-- BADGES -->
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Gurmit147&label=Profile%20Views&color=228B22&style=flat" />
-  <img src="https://img.shields.io/github/followers/Gurmit147?label=Followers&style=social&color=228B22" />
-  <img src="https://img.shields.io/github/commit-activity/m/Gurmit147/Gurmit147?label=Total%20Commits&color=228B22&style=social" />
-  <img src="https://img.shields.io/badge/Student-IT-brightgreen?style=flat&logo=graduation-cap" />
+  <img src="https://komarev.com/ghpvc/?username=Gurmit147&label=Profile%20Views&color=27AE60&style=flat" />
+  <img src="https://img.shields.io/github/followers/Gurmit147?label=Followers&style=social&color=2ECC40" />
+  <img src="https://img.shields.io/github/commit-activity/m/Gurmit147/Gurmit147?label=Total%20Commits&color=27AE60&style=social" />
+  <img src="https://img.shields.io/badge/Student-IT-brightgreen?style=flat&logo=graduation-cap&color=27AE60" />
 </p>
 
 <p align="center">
@@ -154,16 +154,16 @@ Hi! I'm **Gurmit Singh A/L Gurnam Singh**, a Bachelor of Science with Honours (I
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Gurmit147&show_icons=true&count_private=true&hide_border=true&title_color=2E8B57&icon_color=2E8B57&text_color=c9d1d9&bg_color=0D1117" alt="GitHub Stats" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gurmit147&layout=compact&hide_border=true&title_color=2E8B57&text_color=c9d1d9&bg_color=0D1117" alt="Top Languages" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Gurmit147&show_icons=true&count_private=true&hide_border=true&title_color=27AE60&icon_color=2ECC40&text_color=c9d1d9&bg_color=0D1117" alt="GitHub Stats" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gurmit147&layout=compact&hide_border=true&title_color=27AE60&text_color=c9d1d9&bg_color=0D1117" alt="Top Languages" />
 </div>
 
 <div align="center">
-  <img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=Gurmit147&theme=black-ice&hide_border=true&stroke=0000&background=0D1117&ring=2E8B57&fire=2E8B57&currStreakLabel=2E8B57" alt="GitHub Streak" />
+  <img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=Gurmit147&theme=black-ice&hide_border=true&stroke=0000&background=0D1117&ring=27AE60&fire=2ECC40&currStreakLabel=27AE60" alt="GitHub Streak" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Gurmit147&bg_color=0D1117&color=2E8B57&line=2E8B57&point=ffffff&area=true&hide_border=true" width="100%" alt="Contribution Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Gurmit147&bg_color=0D1117&color=2ECC40&line=27AE60&point=ffffff&area=true&hide_border=true" width="100%" alt="Contribution Graph" />
 </div>
 
 <p align="center">
