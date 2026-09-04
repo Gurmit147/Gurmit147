@@ -141,10 +141,6 @@ A digital cooperative management system consisting of a mobile application and w
 
 ## 📊 GitHub Statistics
 
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Gurmit147&show_icons=true&count_private=true&hide_border=true&title_color=00ffff&icon_color=00ffff&text_color=c9d1d9&bg_color=0D1117" alt="GitHub Stats">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gurmit147&layout=compact&hide_border=true&title_color=00ffff&text_color=c9d1d9&bg_color=0D1117" alt="Top Languages">
-</p>
 
 <p align="center">
   <img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=Gurmit147&theme=black-ice&hide_border=true&background=0D1117" alt="GitHub Streak">
