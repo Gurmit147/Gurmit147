@@ -146,17 +146,7 @@ A digital cooperative management system consisting of a mobile application and w
   <img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=Gurmit147&theme=black-ice&hide_border=true&background=0D1117" alt="GitHub Streak">
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Gurmit147&bg_color=0D1117&color=00ffff&line=00ffff&point=ffffff&area=true&hide_border=true" width="100%" alt="GitHub Activity Graph">
-</p>
 
----
-
-## 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Gurmit147&theme=radical&no-frame=false&no-bg=false&margin-w=4" width="100%" alt="GitHub Trophies">
-</p>
 
 ---
 
