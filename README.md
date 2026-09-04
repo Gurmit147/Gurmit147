@@ -134,7 +134,7 @@ A digital cooperative management system consisting of a mobile application and w
 ### 🛠️ Tools & Platforms
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,docker,firebase,vercel,render,vite,npm,apache">
+  <img src="https://skillicons.dev/icons?i=git,github,firebase,vercel,vite,npm,apache">
 </p>
 
 ---
