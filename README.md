@@ -1,7 +1,7 @@
 <!-- ===================== BANNER ===================== -->
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Gurmit147/Gurmit147/main/cyberpunk.gif" alt="GitHub Banner" width="100%">
+  <img src="https://raw.githubusercontent.com/Gurmit147/Gurmit147/main/W5LnBksnN2E3PTCdgDF9g3.png" alt="GitHub Banner" width="100%">
 </p>
 
 <!-- ===================== INTRO ===================== -->
