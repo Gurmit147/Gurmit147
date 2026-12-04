@@ -1,113 +1,261 @@
-<div align="center">
+<!-- ===================== BANNER ===================== -->
 
-<img src="./assets/neon/hero.svg" width="100%" alt="Gurmit Singh — IT undergraduate at Universiti Utara Malaysia. Computer vision, natural language processing and full-stack development. Based in Kedah, Malaysia.">
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Gurmit147/Gurmit147/main/W5LnBksnN2E3PTCdgDF9g3.png" alt="GitHub Banner" width="100%">
+</p>
+
+<!-- ===================== INTRO ===================== -->
+
+<h1 align="center">
+  <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=600&height=70&duration=4000&lines=Hi+There!+👋;I'm+Gurmit+Singh!;Welcome+to+my+GitHub!">
+</h1>
+
+<h3 align="center">
+  <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=00FFFF&center=true&vCenter=true&width=750&lines=💻+Software+Developer;🤖+AI+%26+Machine+Learning+Enthusiast;🚀+Innovator+%26+Builder;🏆+Innovation+Jury;🎓+Information+Technology+Student">
+</h3>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Gurmit147&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views">
+  <img src="https://img.shields.io/github/followers/Gurmit147?label=Followers&style=social" alt="GitHub Followers">
+</p>
+
+---
+
+# 👨‍💻 About Me
+
+Hi! I'm **Gurmit Singh A/L Gurnam Singh**, a **Bachelor of Science with Honours (Information Technology)** student passionate about building practical software solutions and exploring the intersection of **Artificial Intelligence, Machine Learning, and modern application development**.
+
+I enjoy turning ideas into working products — from **web and mobile applications** to **AI-powered systems, machine learning models, and computer vision projects**.
+
+### 🔭 Currently Working On
+
+- 🤖 Machine Learning & Neural Network projects
+- 🧠 AI-powered applications and computer vision
+- 🌐 Full-stack web applications
+- 📱 Cross-platform mobile applications
+- 🚀 Innovative software projects
+
+### 💡 Areas of Interest
+
+`Artificial Intelligence` • `Machine Learning` • `Deep Learning` • `Computer Vision` • `Software Engineering` • `Web Development` • `Mobile Development` • `Cloud & Backend Systems`
+
+---
+
+# 🏆 Achievements & Recognition
+
+| Achievement | Event / Organization |
+| :-- | :-- |
+| 🥈 **Silver Medal** | International Information Management Online Showcase (IIMOS) 2026 |
+| 🥉 **Bronze Award** | iRISE Competition – UiTM Kelantan |
+| 🥇 **Gold Award** | iDRIVE Competition – UTHM Johor |
+| 🏅 **Best Project Award** | Convocation 2023 |
+| 🌟 **Top 10 Finalist** | WorldSkills Malaysia Belia |
+| 🎓 **Dean's List** | Multiple Semesters |
+| ⚖️ **Innovation Jury** | Kuala Lumpur International Invention & Innovation Symposium 2026 |
+
+---
+
+# 🏅 Google Developer Badges
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Chrome%20DevTools-User-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Chrome DevTools User">
+  <img src="https://img.shields.io/badge/GDG%20On%20Campus-Member-34A853?style=for-the-badge&logo=google&logoColor=white" alt="Google Developer Group on Campus Member">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Google%20I%2FO%20'23-Attendee-FBBC04?style=for-the-badge&logo=google&logoColor=black" alt="Google I/O 2023 Attendee">
+  <img src="https://img.shields.io/badge/Google%20Developer%20Program-Member-EA4335?style=for-the-badge&logo=google&logoColor=white" alt="Google Developer Program Member">
+  <img src="https://img.shields.io/badge/Android%20Studio-User-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white" alt="Android Studio User">
+</p>
 
 <br>
 
-<a href="mailto:gurmitgs147@gmail.com"><img src="./assets/neon/contact-email.svg" height="38" alt="Email Gurmit"></a>&nbsp;
-<a href="https://www.linkedin.com/in/gurmit-singh-98b987201"><img src="./assets/neon/contact-linkedin.svg" height="38" alt="Connect on LinkedIn"></a>&nbsp;
-<a href="https://programming-front-end.vercel.app/"><img src="./assets/neon/contact-studysphere.svg" height="38" alt="Explore StudySphere"></a>
+<div align="center">
 
-<br><br>
-
-**[Achievements](#achievements) · [Projects](#selected-projects) · [Experience](#experience--leadership) · [Tech stack](#tech-stack) · [Connect](#lets-connect)**
+| Badge | Date Earned |
+| :-- | :--: |
+| 🌐 **Chrome DevTools User** | May 23, 2026 |
+| 👥 **Google Developer Group on Campus Member** | Oct 29, 2025 |
+| 🎤 **Attendee I/O '23** | Mar 16, 2023 |
+| 🔵 **Joined the Google Developer Program** | Jan 21, 2023 |
+| 🤖 **Android Studio User** | Jan 21, 2023 |
 
 </div>
 
-<br>
+<p align="center">
+  <b>Google Developer • Android • Chrome DevTools • Google I/O • GDG on Campus</b>
+</p>
 
-I’m **Gurmit Singh**, an IT undergraduate at **Universiti Utara Malaysia** and co-founder of **AI Hacker Dorm UUM**. I build at the intersection of computer vision, language models and usable software, turning experiments into interfaces people can try for themselves.
+---
 
-**My focus:** locate what matters in an image, surface the evidence in text, and build the product around it.
+# 🚀 Featured Projects
 
-## Achievements
+## 🎓 StudySphere
 
-<img src="./assets/neon/achievements.svg" width="100%" alt="First place — KL20 Penang semiconductor pitching. Gold — iDRIVE, UTHM. Silver — StudySphere at IIMOS 2026.">
+An educational platform designed to support students through digital learning resources, quizzes, notes, assignments, and interactive learning features.
 
-| Recognition | Achievement |
-| :--- | :--- |
-| **KL20 Penang** | **First place** · Semiconductor pitching |
-| **iDRIVE · UTHM** | **Gold** |
-| **IIMOS 2026** | **Silver medal** · StudySphere |
-| **WorldSkills Malaysia Belia** | **Top 10 finalist** |
-| **Politeknik Seberang Perai** | **Best Project Award** |
-| **Universiti Utara Malaysia** | **Dean’s List** · Multiple semesters |
-| **iRISE · UiTM Kelantan** | **Bronze Award** |
+**Tech Stack:**
 
-## Selected projects
+`React` `Django` `Firebase` `Tailwind CSS`
 
-<img src="./assets/neon/projects.svg" width="100%" alt="Project highlights: licence plate detection — 0.854 mAP@0.5; explainable résumé screening — entity extraction in progress; StudySphere — silver medal at IIMOS 2026.">
+---
 
-### 01 / Licence plate detection
+## 🧠 Stress Detection using Computer Vision
 
-**Finding the plate is the first step.** I trained a YOLO detector to locate licence plates in images, reaching **0.854 mAP@0.5** and a best **F1 of 0.78**. The model draws bounding boxes around plates.
+A deep learning project that uses facial expressions and computer vision techniques to classify stress-related emotional states.
 
-`Computer vision` `YOLO` `Object detection`
+**Tech Stack:**
 
-### 02 / Explainable résumé screening
+`Python` `TensorFlow` `Keras` `OpenCV` `CNN`
 
-**A match should come with evidence.** I’m using **GLiNER** and **Label Studio** to prepare annotations for a **RoBERTa** entity extractor. The next step is requirement-level matching that shows which résumé passages support each skill, qualification and experience score.
+---
 
-`Natural language processing` `Entity extraction` `In progress`
+## ❤️ Heart Disease Expert System
 
-### 03 / StudySphere
+A rule-based expert system combining machine learning with an inference engine to assist with heart disease prediction.
 
-**One place to learn Programming 2.** I built a learning platform where students can read notes, take quizzes and submit assignments, while lecturers publish material and review submissions. Awarded a **silver medal at IIMOS 2026**.
+**Tech Stack:**
 
-`Education` `Web application` `Award-winning project`
+`Python` `Random Forest` `Forward Chaining` `Flutter`
 
-**[Explore StudySphere ↗](https://programming-front-end.vercel.app/)**
+---
 
-<details>
-<summary><strong>More from the project lab</strong></summary>
+## 🛒 E-Koperasi
 
-<br>
+A digital cooperative management system consisting of a mobile application and web-based administration system.
 
-| Project | What I built |
-| :--- | :--- |
-| **Smart Inventory &amp; Expiry Alert System** | An inventory system for small vendors with expiry alerts, low-stock forecasts and a mobile product catalogue. |
-| **Facial expression classification** | A CNN trained on FER2013 expressions grouped into stress and calm labels. **79.54% accuracy on PrivateTest**, with a Flask interface showing predictions alongside webcam input. |
-| **Heart Disease Expert System** | A team project using forward-chaining rules to explain the factors behind a risk category. |
-| **E-Koperasi** | A cooperative management system with inventory, purchase history and TensorFlow-based price verification. |
+**Tech Stack:**
 
-</details>
+`Flutter` `React` `Firebase` `Django` `REST API`
 
-## Experience &amp; leadership
+---
 
-### Coherent Corp · Software engineering trainee
+# 💻 Tech Stack
 
-**Chemor, Malaysia**  
-Built **machine checklists, downtime dashboards and email alerts** with C#, ASP.NET Web Forms and SQL Server, connecting software to day-to-day manufacturing workflows.
+## 🚀 Programming Languages
 
-### AI Hacker Dorm UUM · Co-founder
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,cpp,cs,js,ts,php,dart,html,css" alt="Programming Languages">
+</p>
 
-Help students turn campus problems into working prototypes through **weekly project check-ins**. I also **directed the PayNet Northern Hackathon** and **taught a React and Django workshop**.
+---
 
-## Tech stack
+## ⚡ Frameworks & Libraries
 
-<img src="./assets/neon/stack.svg" width="100%" alt="Technology stack. Vision and NLP: Python, PyTorch, TensorFlow, Keras, OpenCV, YOLO and RoBERTa. Web and mobile: React, Node.js, Express, Django, Flask, Flutter, C# and .NET. Data and deployment: MongoDB, SQL Server, Firebase, Git and Vercel.">
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,django,flask,laravel,flutter,tailwind,bootstrap,nodejs,express,dotnet" alt="Frameworks">
+</p>
 
-<details>
-<summary><strong>View the full toolkit as text</strong></summary>
+---
 
-<br>
+## 🤖 AI & Machine Learning
 
-| Area | Technologies |
-| :--- | :--- |
-| **Vision &amp; NLP** | Python · PyTorch · TensorFlow · Keras · OpenCV · YOLO · RoBERTa |
-| **Web &amp; mobile** | React · Node.js · Express · Django · Flask · Flutter · C# / .NET |
-| **Data &amp; deployment** | MongoDB · SQL Server · Firebase · Git · Vercel |
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv" alt="AI and Machine Learning">
+</p>
 
-</details>
+<p align="center">
 
-## Let’s connect
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 
-Interested in computer vision, language models, or a useful idea we can build together?
+</p>
 
-**[Send me an email ↗](mailto:gurmitgs147@gmail.com)** · **[Connect on LinkedIn ↗](https://www.linkedin.com/in/gurmit-singh-98b987201)**
+---
 
-[Instagram](https://instagram.com/gurmit_singh_03) · [Facebook](https://www.facebook.com/profile.php?id=100070569559151)
+## 🗄️ Databases
 
-<br>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,firebase" alt="Databases">
+</p>
 
-<img src="./assets/neon/footer.svg" width="100%" alt="Gurmit Singh · Keep learning. Keep building.">
+<p align="center">
+
+![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+
+</p>
+
+---
+
+## 🛠️ Tools & Platforms
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,firebase,vercel,vite,npm,apache" alt="Tools and Platforms">
+</p>
+
+<p align="center">
+
+![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
+![Chrome DevTools](https://img.shields.io/badge/Chrome%20DevTools-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+</p>
+
+---
+
+# 📊 GitHub Statistics
+
+<p align="center">
+  <img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=Gurmit147&theme=black-ice&hide_border=true&background=0D1117" alt="GitHub Streak">
+</p>
+
+---
+
+# 🌐 Connect With Me
+
+<p align="center">
+
+  <a href="https://www.linkedin.com/in/gurmit-singh-98b987201">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+
+  <a href="https://instagram.com/gurmit_singh_03">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
+  </a>
+
+  <a href="https://www.facebook.com/profile.php?id=100070569559151">
+    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook">
+  </a>
+
+  <a href="mailto:gurmitgs147@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+  </a>
+
+</p>
+
+---
+
+# 💭 Developer Mindset
+
+<p align="center">
+
+> **"Don't just learn technology. Build something with it."**
+
+</p>
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" width="80%" alt="Random Developer Quote">
+</p>
+
+---
+
+# 🚀 Let's Build Something Amazing
+
+<p align="center">
+  <img src="https://i.ibb.co/2tqgJbL/coding-boy.gif" width="300px" alt="Coding">
+</p>
+
+<p align="center">
+  <strong>✨ Code. Create. Innovate. ✨</strong>
+</p>
+
+<p align="center">
+  <em>Thanks for visiting my GitHub profile! 🚀</em>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer&animation=twinkling" width="100%" alt="Footer">
+</p>
