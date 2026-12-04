@@ -1,0 +1,34 @@
+GURMIT147 — FUTURISTIC GITHUB PROFILE
+
+Preview
+Open preview.html in a browser. The theme button previews the artwork on light
+and dark page backgrounds. The SVGs animate automatically and respect the
+browser's reduced-motion preference.
+
+Publish
+1. Open your public GitHub profile repository, Gurmit147/Gurmit147.
+2. Put README.md in the repository root and assets/neon/ alongside it.
+3. Commit the changes. Keep the asset filenames and folder structure intact.
+4. Optionally include .github/workflows/readme.yml for artwork validation.
+
+GitHub displays a profile README from the public repository matching your
+username: https://docs.github.com/en/account-and-profile/how-tos/profile-customization/managing-your-profile-readme
+
+Editing
+Edit README.md to update your written profile. The SVG artwork is editable
+text. When updating a highlighted achievement or project metric, update its
+SVG, README text and image alt text together.
+
+The HTML file is a local preview; GitHub renders README.md using its own layout.
+The preview and this setup file do not need to be uploaded to your repository.
+
+Content
+Achievements, roles, project metrics and contacts were preserved from your
+supplied profile. Only IIMOS is dated (2026) in that source. The resume
+matching project is presented as work in progress. No GitHub statistics,
+new awards, project repository URLs or availability claims were invented.
+
+Design
+Original local SVG artwork inspired by the animated-card approach in:
+https://github.com/ANDROIDHASSAN/ANDROIDHASSAN
+No third-party badge, animation, font or statistics service is required.

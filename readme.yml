@@ -1,0 +1,25 @@
+name: Check profile artwork
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate SVGs referenced in the profile
+        run: |
+          python3 - <<'PY'
+          import re
+          import xml.etree.ElementTree as ET
+          from pathlib import Path
+
+          readme = Path('README.md').read_text(encoding='utf-8')
+          paths = re.findall(r'src="(\./[^\"]+\.svg)"', readme)
+          assert paths, 'No local profile artwork found'
+          for path in paths:
+              root = ET.parse(path).getroot()
+              assert root.tag.endswith('svg'), path
+              assert root.get('viewBox'), path
+          print(f'Validated {len(paths)} local SVG assets')
+          PY

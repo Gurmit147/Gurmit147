@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="250" viewBox="0 0 1040 250" role="img" aria-labelledby="title desc">
+  <title id="title">Gurmit Singh — selected achievements</title>
+  <desc id="desc">First place in semiconductor pitching at KL20 Penang. Gold at iDRIVE, UTHM. Silver for StudySphere at IIMOS 2026.</desc>
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101d30"/><stop offset="1" stop-color="#0a1220"/></linearGradient>
+    <linearGradient id="line"><stop stop-color="#59f4ff"/><stop offset=".5" stop-color="#b49aff"/><stop offset="1" stop-color="#ffc76a"/></linearGradient>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".65" fill="#34506b" opacity=".45"/></pattern>
+  </defs>
+  <style>
+    .sans{font-family:'Segoe UI',Arial,sans-serif}.mono{font-family:Consolas,'Courier New',monospace}
+    @media(prefers-reduced-motion:no-preference){.signal{animation:signal 5s ease-in-out infinite}.signal2{animation-delay:1.3s}.signal3{animation-delay:2.6s}@keyframes signal{0%,100%{opacity:.4}50%{opacity:1}}}
+  </style>
+  <rect x=".5" y=".5" width="1039" height="249" rx="16" fill="#070c17" stroke="#25354c"/>
+  <rect x="16" y="16" width="1008" height="218" rx="8" fill="url(#dots)"/>
+  <path d="M25 29h16m-8-8v16" fill="none" stroke="#59f4ff" stroke-width="1.5"/>
+  <text class="mono" x="52" y="34" font-size="14" letter-spacing="2" fill="#9aabc4">SELECTED ACHIEVEMENTS</text>
+  <path d="M342 29H1008" stroke="url(#line)" opacity=".4"/>
+  <!-- First place -->
+  <path d="M22 58H330V216L318 228H22Z" fill="url(#panel)" stroke="#314257"/>
+  <path d="M22 84V58H62" fill="none" stroke="#ffc76a" stroke-width="2"/>
+  <path d="M286 228h32l12-12v-16" fill="none" stroke="#ffc76a" opacity=".5"/>
+  <text class="mono" x="42" y="86" fill="#ffc76a" font-size="14" letter-spacing="1.5">01 / PITCHING</text>
+  <g transform="translate(269 107)" fill="none" stroke="#ffc76a" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M-13-16H13V-2C13 8 7 13 0 15C-7 13-13 8-13-2Z" stroke-width="1.8"/>
+    <path d="M-13-11h-8v8c0 6 4 9 10 10m24-18h8v8c0 6-4 9-10 10M0 15v10m-10 5h20M-6 25H6" stroke-width="1.8"/>
+    <path d="m0-10 2.5 5 5.5.8-4 3.9 1 5.5L0 2.6l-5 2.6 1-5.5-4-3.9 5.5-.8Z" fill="#ffc76a" stroke="none" opacity=".85"/>
+    <circle class="signal" cx="0" cy="1" r="36" stroke-dasharray="2 7" opacity=".6"/>
+  </g>
+  <text class="sans" x="42" y="136" fill="#edf5ff" font-size="29" font-weight="700" letter-spacing="-.7">FIRST PLACE</text>
+  <text class="sans" x="42" y="177" fill="#edf5ff" font-size="20" font-weight="600">KL20 Penang</text>
+  <text class="sans" x="42" y="204" fill="#9aabc4" font-size="17">Semiconductor pitching</text>
+  <!-- Gold -->
+  <path d="M366 58H674V216L662 228H366Z" fill="url(#panel)" stroke="#314257"/>
+  <path d="M366 84V58h40" fill="none" stroke="#7af7c5" stroke-width="2"/>
+  <path d="M630 228h32l12-12v-16" fill="none" stroke="#7af7c5" opacity=".5"/>
+  <text class="mono" x="386" y="86" fill="#7af7c5" font-size="14" letter-spacing="1.5">02 / INNOVATION</text>
+  <g transform="translate(614 108)" fill="none" stroke="#7af7c5" stroke-linejoin="round">
+    <path d="m-16-26 7 18h18l7-18H5L0-13-5-26Z" stroke-width="1.5"/>
+    <circle cy="10" r="18" stroke-width="1.8"/><circle cy="10" r="13" opacity=".4"/>
+    <path d="m0 0 3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1Z" fill="#7af7c5" stroke="none" opacity=".85"/>
+    <circle class="signal signal2" cx="0" cy="1" r="36" stroke-dasharray="2 7" opacity=".6"/>
+  </g>
+  <text class="sans" x="386" y="136" fill="#edf5ff" font-size="34" font-weight="700" letter-spacing="-.7">GOLD</text>
+  <text class="sans" x="386" y="177" fill="#edf5ff" font-size="20" font-weight="600">iDRIVE</text>
+  <text class="sans" x="386" y="204" fill="#9aabc4" font-size="17">UTHM</text>
+  <!-- Silver -->
+  <path d="M710 58H1018V216L1006 228H710Z" fill="url(#panel)" stroke="#314257"/>
+  <path d="M710 84V58h40" fill="none" stroke="#b49aff" stroke-width="2"/>
+  <path d="M974 228h32l12-12v-16" fill="none" stroke="#b49aff" opacity=".5"/>
+  <text class="mono" x="730" y="86" fill="#b49aff" font-size="14" letter-spacing="1.5">03 / EDTECH</text>
+  <g transform="translate(958 108)" fill="none" stroke="#b49aff" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M0-19 17-9V11L0 21-17 11V-9Z" stroke-width="1.8"/>
+    <path d="M0-12 11-6V7L0 14-11 7V-6Z" opacity=".5"/>
+    <path d="m-7 1 5 5 10-11" stroke-width="2.3"/>
+    <path d="M-23-8c-10 18-5 29 9 35M23-8c10 18 5 29-9 35m-11-13-7-4m9 11-8-1m49-6 7-4m-9 11 8-1" stroke-width="1.5"/>
+    <circle class="signal signal3" cx="0" cy="1" r="36" stroke-dasharray="2 7" opacity=".6"/>
+  </g>
+  <text class="sans" x="730" y="136" fill="#edf5ff" font-size="34" font-weight="700" letter-spacing="-.7">SILVER</text>
+  <text class="sans" x="730" y="177" fill="#edf5ff" font-size="20" font-weight="600">IIMOS 2026</text>
+  <text class="sans" x="730" y="204" fill="#9aabc4" font-size="17">StudySphere</text>
+</svg>
