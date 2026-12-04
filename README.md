@@ -1,18 +1,11 @@
 <img src="./assets/hero.svg" width="100%" alt="Gurmit Singh | Computer Vision and Applied AI | Universiti Utara Malaysia">
 
-<p align="center"><a href="#selected-work">Selected work</a> · <a href="#inside-my-cnn">Inside my CNN</a> · <a href="https://www.linkedin.com/in/gurmit-singh-98b987201">LinkedIn</a> · <a href="mailto:gurmitgs147@gmail.com">Email</a></p>
+
 
 I’m **Gurmit Singh A/L Gurnam Singh**, an IT undergraduate at Universiti Utara Malaysia. I work on two kinds of vision problems: deciding what an image shows and finding where an object sits in a frame. I also build the interfaces people use to try my models.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/honours-dark.svg"><img src="./assets/honours-light.svg" width="100%" alt="Gold at iDRIVE, WorldSkills Malaysia Belia Top 10, first place in semiconductor product pitching at KL20 Penang"></picture>
 
-## Selected work
-
-<!-- ===================== BANNER ===================== -->
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Gurmit147/Gurmit147/main/W5LnBksnN2E3PTCdgDF9g3.png" alt="GitHub Banner" width="100%">
-</p>
 
 <!-- ===================== INTRO ===================== -->
 
