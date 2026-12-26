@@ -12,16 +12,16 @@
     <img src="./assets/stack.svg" width="100%" alt="My stack · Python, HTML, JavaScript, CSS, Visual Basic, Java, C++, Kotlin, PHP, Jupyter and TypeScript">
   </picture>
 </p>
-
+<!--
 <p align="center">
   <a href="https://github.com/Gurmit147/python-final"><picture><source media="(max-width: 650px)" srcset="./assets/mobile/project-1.svg" /><img align="top" width="50%" src="./assets/project-1.svg" alt="python-final · Python practical test"></picture></a><a href="https://github.com/Gurmit147/IPT-Final"><picture><source media="(max-width: 650px)" srcset="./assets/mobile/project-2.svg" /><img align="top" width="50%" src="./assets/project-2.svg" alt="IPT-Final · Java practical test"></picture></a><br>
   <a href="https://github.com/Gurmit147/ColdPlay-Final-exam-"><picture><source media="(max-width: 650px)" srcset="./assets/mobile/project-3.svg" /><img align="top" width="50%" src="./assets/project-3.svg" alt="ColdPlay-Final-exam- · Visual Basic .NET practical test"></picture></a><a href="https://github.com/Gurmit147/Project2-VB"><picture><source media="(max-width: 650px)" srcset="./assets/mobile/project-4.svg" /><img align="top" width="50%" src="./assets/project-4.svg" alt="Project2-VB · Visual Basic .NET project"></picture></a>
-</p> 
+</p> -->
 
-<!---
+
 <p align="center">
   <img src="./assets/coming-soon.svg" width="50%" alt="Coming Soon">
-</p> -->
+</p> 
 
 
 <p align="center">
