@@ -55,11 +55,25 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/gurmit-singh-98b987201">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:gurmitgs147@gmail.com">Email</a> &nbsp;·&nbsp;
-  <a href="https://instagram.com/gurmit_singh_03">Instagram</a> &nbsp;·&nbsp;
-  <a href="https://www.facebook.com/profile.php?id=100070569559151">Facebook</a>
+
+  <a href="https://www.linkedin.com/in/gurmit-singh-98b987201">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+
+  <a href="https://instagram.com/gurmit_singh_03">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
+  </a>
+
+  <a href="https://www.facebook.com/profile.php?id=100070569559151">
+    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook">
+  </a>
+
+  <a href="mailto:gurmitgs147@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+  </a>
+
 </p>
+
 
 <details>
 <summary><strong>About me and my projects</strong></summary>
