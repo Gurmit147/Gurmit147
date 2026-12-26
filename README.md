@@ -7,6 +7,13 @@
 </p>
 
 <p align="center">
+  <picture>
+    <source media="(max-width: 650px)" srcset="./assets/mobile/stack.svg" />
+    <img src="./assets/stack.svg" width="100%" alt="My stack · Python, HTML, JavaScript, CSS, Visual Basic, Java, C++, Kotlin, PHP, Jupyter and TypeScript">
+  </picture>
+</p>
+
+<p align="center">
   <a href="https://github.com/Gurmit147/python-final"><picture><source media="(max-width: 650px)" srcset="./assets/mobile/project-1.svg" /><img align="top" width="50%" src="./assets/project-1.svg" alt="python-final · Python practical test"></picture></a><a href="https://github.com/Gurmit147/IPT-Final"><picture><source media="(max-width: 650px)" srcset="./assets/mobile/project-2.svg" /><img align="top" width="50%" src="./assets/project-2.svg" alt="IPT-Final · Java practical test"></picture></a><br>
   <a href="https://github.com/Gurmit147/ColdPlay-Final-exam-"><picture><source media="(max-width: 650px)" srcset="./assets/mobile/project-3.svg" /><img align="top" width="50%" src="./assets/project-3.svg" alt="ColdPlay-Final-exam- · Visual Basic .NET practical test"></picture></a><a href="https://github.com/Gurmit147/Project2-VB"><picture><source media="(max-width: 650px)" srcset="./assets/mobile/project-4.svg" /><img align="top" width="50%" src="./assets/project-4.svg" alt="Project2-VB · Visual Basic .NET project"></picture></a>
 </p>
@@ -15,6 +22,15 @@
   <a href="https://github.com/Gurmit147?tab=overview#year-list-container"><picture>
     <source media="(max-width: 650px)" srcset="./assets/mobile/activity.svg" />
     <img src="./assets/activity.svg" width="100%" alt="A blue spaceship highlights active days on my GitHub contribution calendar.">
+  </picture></a>
+</p>
+
+## The city I built this year
+
+<p align="center">
+  <a href="https://github.com/Gurmit147?tab=overview#year-list-container"><picture>
+    <source media="(max-width: 650px)" srcset="./assets/mobile/city.svg" />
+    <img src="./assets/city.svg" width="100%" alt="My last year of GitHub contributions as a city. Each active day has one tower. Taller towers show more contributions.">
   </picture></a>
 </p>
 
@@ -66,11 +82,11 @@ I like starting with a problem I can see first-hand. For **StudySphere**, that m
 
 | Area | Languages and tools |
 | --- | --- |
-| Languages | Python, Java, C++, C#, JavaScript, TypeScript, PHP, Dart, HTML, CSS |
+| Languages | Python, Java, Visual Basic, C++, C#, Kotlin, JavaScript, TypeScript, PHP, HTML, CSS |
 | Web and mobile | React, Flutter, Django, Flask, Laravel, Node.js, Express, .NET, Tailwind CSS, Bootstrap |
 | Machine learning | TensorFlow, Keras, PyTorch, OpenCV, scikit-learn, NumPy, pandas |
 | Data | MySQL, MongoDB, Firebase, MariaDB, SQL Server |
-| Development | Git, GitHub, Vercel, Vite, npm, Apache, Android Studio, Chrome DevTools, VS Code |
+| Development | Git, GitHub, Jupyter, Vercel, Vite, npm, Apache, Android Studio, Chrome DevTools, VS Code |
 
 </details>
 

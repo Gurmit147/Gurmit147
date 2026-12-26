@@ -1,0 +1,1460 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="446" viewBox="0 0 480 446" role="img">
+<title>Contribution city · 329 contributions · 76 active days · peak of 42 in one day</title>
+<desc>Each diagonal strip is a week. A taller building means more contributions on that day.</desc>
+<defs>
+  <linearGradient id="sea" x1="0" y1="0" x2="1" y2=".83"><stop stop-color="#072b2e"/><stop offset=".46" stop-color="#104a46"/><stop offset="1" stop-color="#082c30"/></linearGradient>
+  <linearGradient id="shade" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#ddfff7" stop-opacity=".04"/><stop offset="1" stop-color="#063f44" stop-opacity=".39"/></linearGradient>
+  <radialGradient id="halo"><stop stop-color="#cdfff6" stop-opacity=".76"/><stop offset="1" stop-color="#44e8c6" stop-opacity="0"/></radialGradient>
+</defs>
+<style>
+  .wall,.cap,.glow {animation-duration:9.2s;animation-iteration-count:infinite;animation-timing-function:linear;animation-delay:var(--delay)}
+  .wall{animation-name:rise;transform-origin:0 0;transform-box:view-box}
+  .cap{animation-name:roof}
+  .glow{animation-name:shine}
+  @keyframes rise{0%,2.5%,19.8%,100%{transform:scaleY(1)}8.3%{transform:scaleY(.15)}16.7%{transform:scaleY(1.055)}}
+  @keyframes roof{0%,2.5%,19.8%,100%{transform:translateY(0)}8.3%{transform:translateY(var(--fall))}16.7%{transform:translateY(var(--crest))}}
+  @keyframes shine{0%,4.8%,24.2%,100%{opacity:0}14%{opacity:1}}
+  @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="1" y="1" rx="22" width="478" height="444" fill="url(#sea)" stroke="#2f958a" stroke-width="1.4"/>
+<path d="M74.4 146.87l381.6 219.04 -50.4 28.93 -381.6 -219.04Z" transform="translate(0 6.6)" fill="#001e21" opacity=".3"/>
+  <path d="M74.4 146.87l381.6 219.04 -50.4 28.93 -381.6 -219.04Z" transform="translate(0 2.6)" fill="#0d4645" stroke="#185757" stroke-width="1"/>
+  <path d="M74.4 146.87l381.6 219.04 -50.4 28.93 -381.6 -219.04Z" fill="#0d4545" stroke="#2a7974" stroke-width=".8"/>
+<path transform="translate(74.4 151)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#195754" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(67.2 155.13)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#1b5e59" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(81.6 155.13)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#1b5e59" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(60 159.27)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(74.4 159.27)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(88.8 159.27)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(52.8 163.4)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(67.2 163.4)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(81.6 163.4)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(96 163.4)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(45.6 167.53)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(60 167.53)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#195754" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(74.4 167.53)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#195754" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(88.8 167.53)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#195754" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(103.2 167.53)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#195754" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(38.4 171.66)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#1b5e59" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(52.8 171.66)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#1b5e59" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(67.2 171.66)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#1b5e59" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(81.6 171.66)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#1b5e59" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(96 171.66)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#1b5e59" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(110.4 171.66)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#1b5e59" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(31.2 175.8)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(45.6 175.8)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(60 175.8)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(74.4 175.8)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(88.8 175.8)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(103.2 175.8)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(117.6 175.8)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(38.4 179.93)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(52.8 179.93)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(67.2 179.93)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(81.6 179.93)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(96 179.93)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(110.4 179.93)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(124.8 179.93)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(45.6 184.06)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#195754" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(60 184.06)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#195754" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(74.4 184.06)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#195754" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(88.8 184.06)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#195754" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(103.2 184.06)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#195754" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(117.6 184.06)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#195754" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(132 184.06)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#195754" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(52.8 188.2)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#1b5e59" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(67.2 188.2)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#1b5e59" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(81.6 188.2)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#1b5e59" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(96 188.2)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#1b5e59" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(110.4 188.2)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(124.8 188.2)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(139.2 188.2)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#1b5e59" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(60 192.33)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(74.4 192.33)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(88.8 192.33)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(103.2 192.33)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(117.6 192.33)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(132 192.33)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(146.4 192.33)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(67.2 196.46)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(81.6 196.46)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(96 196.46)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(110.4 196.46)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(124.8 196.46)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(139.2 196.46)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(153.6 196.46)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(74.4 200.59)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#195754" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(88.8 200.59)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#195754" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(103.2 200.59)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#195754" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(117.6 200.59)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#195754" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(132 200.59)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(146.4 200.59)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#195754" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(160.8 200.59)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#195754" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(81.6 204.73)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#1b5e59" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(96 204.73)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#1b5e59" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(110.4 204.73)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#1b5e59" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(124.8 204.73)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#1b5e59" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(139.2 204.73)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#1b5e59" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(153.6 204.73)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#1b5e59" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(168 204.73)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#1b5e59" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(88.8 208.86)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(103.2 208.86)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(117.6 208.86)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(132 208.86)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(146.4 208.86)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(160.8 208.86)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(175.2 208.86)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(96 212.99)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(110.4 212.99)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(124.8 212.99)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(139.2 212.99)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(153.6 212.99)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(168 212.99)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(182.4 212.99)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(103.2 217.12)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#195754" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(117.6 217.12)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#195754" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(132 217.12)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#195754" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(146.4 217.12)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#195754" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(160.8 217.12)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(175.2 217.12)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#195754" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(189.6 217.12)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#195754" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(110.4 221.26)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(124.8 221.26)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#1b5e59" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(139.2 221.26)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#1b5e59" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(153.6 221.26)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#1b5e59" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(168 221.26)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#1b5e59" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(182.4 221.26)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#1b5e59" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(196.8 221.26)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(117.6 225.39)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(132 225.39)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(146.4 225.39)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(160.8 225.39)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(175.2 225.39)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(189.6 225.39)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(204 225.39)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(124.8 229.52)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(139.2 229.52)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(153.6 229.52)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(168 229.52)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(182.4 229.52)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(196.8 229.52)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(211.2 229.52)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(132 233.66)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#195754" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(146.4 233.66)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(160.8 233.66)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#195754" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(175.2 233.66)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#195754" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(189.6 233.66)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(204 233.66)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(218.4 233.66)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(139.2 237.79)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#1b5e59" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(153.6 237.79)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(168 237.79)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#1b5e59" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(182.4 237.79)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#1b5e59" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(196.8 237.79)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(211.2 237.79)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#1b5e59" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(225.6 237.79)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#1b5e59" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(146.4 241.92)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(160.8 241.92)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(175.2 241.92)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(189.6 241.92)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(204 241.92)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(218.4 241.92)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(232.8 241.92)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(153.6 246.05)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(168 246.05)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(182.4 246.05)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(196.8 246.05)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(211.2 246.05)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(225.6 246.05)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(240 246.05)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(160.8 250.19)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(175.2 250.19)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(189.6 250.19)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#195754" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(204 250.19)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#195754" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(218.4 250.19)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#195754" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(232.8 250.19)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(247.2 250.19)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#195754" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(168 254.32)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#1b5e59" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(182.4 254.32)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#1b5e59" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(196.8 254.32)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#1b5e59" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(211.2 254.32)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#1b5e59" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(225.6 254.32)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(240 254.32)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#1b5e59" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(254.4 254.32)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#1b5e59" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(175.2 258.45)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(189.6 258.45)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(204 258.45)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(218.4 258.45)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(232.8 258.45)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(247.2 258.45)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(261.6 258.45)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(182.4 262.59)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(196.8 262.59)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(211.2 262.59)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(225.6 262.59)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(240 262.59)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(254.4 262.59)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(268.8 262.59)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(189.6 266.72)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#195754" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(204 266.72)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#195754" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(218.4 266.72)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#195754" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(232.8 266.72)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#195754" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(247.2 266.72)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#195754" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(261.6 266.72)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#195754" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(276 266.72)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#195754" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(196.8 270.85)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#1b5e59" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(211.2 270.85)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(225.6 270.85)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#1b5e59" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(240 270.85)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#1b5e59" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(254.4 270.85)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#1b5e59" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(268.8 270.85)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#1b5e59" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(283.2 270.85)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#1b5e59" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(204 274.98)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(218.4 274.98)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(232.8 274.98)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(247.2 274.98)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(261.6 274.98)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(276 274.98)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(290.4 274.98)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(211.2 279.12)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(225.6 279.12)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(240 279.12)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(254.4 279.12)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(268.8 279.12)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(283.2 279.12)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(297.6 279.12)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(218.4 283.25)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#195754" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(232.8 283.25)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#195754" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(247.2 283.25)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#195754" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(261.6 283.25)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#195754" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(276 283.25)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#195754" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(290.4 283.25)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#195754" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(304.8 283.25)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(225.6 287.38)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#1b5e59" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(240 287.38)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#1b5e59" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(254.4 287.38)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(268.8 287.38)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(283.2 287.38)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#1b5e59" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(297.6 287.38)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#1b5e59" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(312 287.38)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#1b5e59" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(232.8 291.52)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(247.2 291.52)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(261.6 291.52)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(276 291.52)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(290.4 291.52)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(304.8 291.52)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(319.2 291.52)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(240 295.65)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(254.4 295.65)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(268.8 295.65)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(283.2 295.65)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(297.6 295.65)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(312 295.65)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(326.4 295.65)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(247.2 299.78)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#195754" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(261.6 299.78)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#195754" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(276 299.78)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(290.4 299.78)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#195754" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(304.8 299.78)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(319.2 299.78)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#195754" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(333.6 299.78)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(254.4 303.91)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#1b5e59" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(268.8 303.91)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(283.2 303.91)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(297.6 303.91)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#1b5e59" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(312 303.91)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#1b5e59" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(326.4 303.91)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#1b5e59" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(340.8 303.91)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#1b5e59" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(261.6 308.05)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(276 308.05)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(290.4 308.05)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(304.8 308.05)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(319.2 308.05)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(333.6 308.05)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(348 308.05)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(268.8 312.18)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(283.2 312.18)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(297.6 312.18)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(312 312.18)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(326.4 312.18)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(340.8 312.18)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(355.2 312.18)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(276 316.31)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#195754" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(290.4 316.31)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(304.8 316.31)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#195754" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(319.2 316.31)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#195754" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(333.6 316.31)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(348 316.31)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(362.4 316.31)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(283.2 320.44)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#1b5e59" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(297.6 320.44)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(312 320.44)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#1b5e59" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(326.4 320.44)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#1b5e59" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(340.8 320.44)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#1b5e59" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(355.2 320.44)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(369.6 320.44)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#1b5e59" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(290.4 324.58)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(304.8 324.58)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(319.2 324.58)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(333.6 324.58)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(348 324.58)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(362.4 324.58)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(376.8 324.58)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(297.6 328.71)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(312 328.71)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(326.4 328.71)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(340.8 328.71)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(355.2 328.71)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(369.6 328.71)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(384 328.71)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(304.8 332.84)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#195754" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(319.2 332.84)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#195754" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(333.6 332.84)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#195754" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(348 332.84)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#195754" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(362.4 332.84)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#195754" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(376.8 332.84)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#195754" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(391.2 332.84)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#195754" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(312 336.98)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#1b5e59" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(326.4 336.98)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#1b5e59" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(340.8 336.98)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#1b5e59" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(355.2 336.98)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#1b5e59" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(369.6 336.98)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#1b5e59" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(384 336.98)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#1b5e59" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(398.4 336.98)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#1b5e59" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(319.2 341.11)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(333.6 341.11)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(348 341.11)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(362.4 341.11)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(376.8 341.11)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(391.2 341.11)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(405.6 341.11)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(326.4 345.24)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(340.8 345.24)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(355.2 345.24)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(369.6 345.24)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(384 345.24)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(398.4 345.24)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(412.8 345.24)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(333.6 349.37)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#195754" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(348 349.37)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#195754" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(362.4 349.37)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#195754" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(376.8 349.37)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#195754" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(391.2 349.37)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#195754" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(405.6 349.37)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(420 349.37)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#195754" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(340.8 353.51)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#1b5e59" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(355.2 353.51)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#1b5e59" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(369.6 353.51)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(384 353.51)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#1b5e59" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(398.4 353.51)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#1b5e59" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(412.8 353.51)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#1b5e59" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(427.2 353.51)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#1b5e59" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(348 357.64)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(362.4 357.64)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(376.8 357.64)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(391.2 357.64)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(405.6 357.64)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(420 357.64)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(434.4 357.64)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(355.2 361.77)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(369.6 361.77)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(384 361.77)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(398.4 361.77)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(412.8 361.77)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(427.2 361.77)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(441.6 361.77)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(362.4 365.91)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#195754" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(376.8 365.91)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(391.2 365.91)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#195754" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(405.6 365.91)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(420 365.91)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#195754" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(434.4 365.91)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#195754" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(448.8 365.91)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#195754" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(369.6 370.04)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#1b5e59" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(384 370.04)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#1b5e59" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(398.4 370.04)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(412.8 370.04)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#1b5e59" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(427.2 370.04)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#1b5e59" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(441.6 370.04)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(376.8 374.17)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(391.2 374.17)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(405.6 374.17)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(420 374.17)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(434.4 374.17)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(384 378.3)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(398.4 378.3)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(412.8 378.3)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(427.2 378.3)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(391.2 382.44)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(405.6 382.44)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#195754" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(420 382.44)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#195754" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(398.4 386.57)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#21857a" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(412.8 386.57)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#1b5e59" stroke="#0d4342" stroke-width=".43"/>
+<path transform="translate(405.6 390.7)" d="M0 -3.92 6.9 0 0 3.92 -6.9 0Z" fill="#185a57" stroke="#0d4342" stroke-width=".43"/>
+<g class="tower" transform="translate(45.6 167.53)" style="--delay:-9.09s;--fall:5.88px;--crest:-0.38px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="6.92" y="-6.92" fill="#21ad9f"/>
+        <rect width="6.55" height="6.92" y="-6.92" fill="url(#shade)"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="6.92" y="-6.92" fill="#18857f"/>
+        <rect width="6.55" height="6.92" y="-6.92" fill="url(#shade)"/></g>
+      </g>
+      <g transform="translate(0 -6.92)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#57e3d0" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<g class="tower" transform="translate(96 179.93)" style="--delay:-8.52s;--fall:7.4px;--crest:-0.48px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="8.71" y="-8.71" fill="#42c9b9"/>
+        <rect width="6.55" height="8.71" y="-8.71" fill="url(#shade)"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="8.71" y="-8.71" fill="#239e97"/>
+        <rect width="6.55" height="8.71" y="-8.71" fill="url(#shade)"/></g>
+      </g>
+      <g transform="translate(0 -8.71)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#83f4df" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<g class="tower" transform="translate(110.4 188.2)" style="--delay:-8.27s;--fall:5.88px;--crest:-0.38px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="6.92" y="-6.92" fill="#21ad9f"/>
+        <rect width="6.55" height="6.92" y="-6.92" fill="url(#shade)"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="6.92" y="-6.92" fill="#18857f"/>
+        <rect width="6.55" height="6.92" y="-6.92" fill="url(#shade)"/></g>
+      </g>
+      <g transform="translate(0 -6.92)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#57e3d0" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<g class="tower" transform="translate(124.8 188.2)" style="--delay:-8.17s;--fall:4.22px;--crest:-0.27px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="4.97" y="-4.97" fill="#21ad9f"/>
+        <rect width="6.55" height="4.97" y="-4.97" fill="url(#shade)"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="4.97" y="-4.97" fill="#18857f"/>
+        <rect width="6.55" height="4.97" y="-4.97" fill="url(#shade)"/></g>
+      </g>
+      <g transform="translate(0 -4.97)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#57e3d0" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<g class="tower" transform="translate(103.2 192.33)" style="--delay:-8.24s;--fall:4.22px;--crest:-0.27px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="4.97" y="-4.97" fill="#21ad9f"/>
+        <rect width="6.55" height="4.97" y="-4.97" fill="url(#shade)"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="4.97" y="-4.97" fill="#18857f"/>
+        <rect width="6.55" height="4.97" y="-4.97" fill="url(#shade)"/></g>
+      </g>
+      <g transform="translate(0 -4.97)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#57e3d0" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<g class="tower" transform="translate(132 200.59)" style="--delay:-7.89s;--fall:19.04px;--crest:-1.23px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="22.4" y="-22.4" fill="#63dfc8"/>
+        <rect width="6.55" height="22.4" y="-22.4" fill="url(#shade)"/><path d="M1.2 -4h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.48"/><path d="M1.2 -7.5h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.48"/><path d="M1.2 -11h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.48"/><path d="M1.2 -14.5h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.48"/><path d="M1.2 -18h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.48"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="22.4" y="-22.4" fill="#3cb8aa"/>
+        <rect width="6.55" height="22.4" y="-22.4" fill="url(#shade)"/><path d="M1.2 -4h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.31"/><path d="M1.2 -7.5h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.31"/><path d="M1.2 -11h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.31"/><path d="M1.2 -14.5h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.31"/><path d="M1.2 -18h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.31"/></g>
+      </g>
+      <g transform="translate(0 -22.4)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#a2ffea" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<g class="tower" transform="translate(160.8 208.86)" style="--delay:-7.55s;--fall:5.88px;--crest:-0.38px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="6.92" y="-6.92" fill="#21ad9f"/>
+        <rect width="6.55" height="6.92" y="-6.92" fill="url(#shade)"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="6.92" y="-6.92" fill="#18857f"/>
+        <rect width="6.55" height="6.92" y="-6.92" fill="url(#shade)"/></g>
+      </g>
+      <g transform="translate(0 -6.92)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#57e3d0" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<g class="tower" transform="translate(160.8 217.12)" style="--delay:-7.39s;--fall:5.88px;--crest:-0.38px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="6.92" y="-6.92" fill="#21ad9f"/>
+        <rect width="6.55" height="6.92" y="-6.92" fill="url(#shade)"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="6.92" y="-6.92" fill="#18857f"/>
+        <rect width="6.55" height="6.92" y="-6.92" fill="url(#shade)"/></g>
+      </g>
+      <g transform="translate(0 -6.92)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#57e3d0" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<g class="tower" transform="translate(110.4 221.26)" style="--delay:-7.66s;--fall:5.88px;--crest:-0.38px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="6.92" y="-6.92" fill="#21ad9f"/>
+        <rect width="6.55" height="6.92" y="-6.92" fill="url(#shade)"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="6.92" y="-6.92" fill="#18857f"/>
+        <rect width="6.55" height="6.92" y="-6.92" fill="url(#shade)"/></g>
+      </g>
+      <g transform="translate(0 -6.92)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#57e3d0" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<g class="tower" transform="translate(196.8 221.26)" style="--delay:-7.07s;--fall:7.4px;--crest:-0.48px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="8.71" y="-8.71" fill="#42c9b9"/>
+        <rect width="6.55" height="8.71" y="-8.71" fill="url(#shade)"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="8.71" y="-8.71" fill="#239e97"/>
+        <rect width="6.55" height="8.71" y="-8.71" fill="url(#shade)"/></g>
+      </g>
+      <g transform="translate(0 -8.71)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#83f4df" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<g class="tower" transform="translate(196.8 229.52)" style="--delay:-6.92s;--fall:11.58px;--crest:-0.75px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="13.62" y="-13.62" fill="#42c9b9"/>
+        <rect width="6.55" height="13.62" y="-13.62" fill="url(#shade)"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="13.62" y="-13.62" fill="#239e97"/>
+        <rect width="6.55" height="13.62" y="-13.62" fill="url(#shade)"/></g>
+      </g>
+      <g transform="translate(0 -13.62)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#83f4df" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<g class="tower" transform="translate(211.2 229.52)" style="--delay:-6.82s;--fall:10.23px;--crest:-0.66px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="12.04" y="-12.04" fill="#42c9b9"/>
+        <rect width="6.55" height="12.04" y="-12.04" fill="url(#shade)"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="12.04" y="-12.04" fill="#239e97"/>
+        <rect width="6.55" height="12.04" y="-12.04" fill="url(#shade)"/></g>
+      </g>
+      <g transform="translate(0 -12.04)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#83f4df" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<g class="tower" transform="translate(146.4 233.66)" style="--delay:-7.19s;--fall:4.22px;--crest:-0.27px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="4.97" y="-4.97" fill="#21ad9f"/>
+        <rect width="6.55" height="4.97" y="-4.97" fill="url(#shade)"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="4.97" y="-4.97" fill="#18857f"/>
+        <rect width="6.55" height="4.97" y="-4.97" fill="url(#shade)"/></g>
+      </g>
+      <g transform="translate(0 -4.97)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#57e3d0" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<g class="tower" transform="translate(189.6 233.66)" style="--delay:-6.89s;--fall:8.85px;--crest:-0.57px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="10.41" y="-10.41" fill="#42c9b9"/>
+        <rect width="6.55" height="10.41" y="-10.41" fill="url(#shade)"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="10.41" y="-10.41" fill="#239e97"/>
+        <rect width="6.55" height="10.41" y="-10.41" fill="url(#shade)"/></g>
+      </g>
+      <g transform="translate(0 -10.41)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#83f4df" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<g class="tower" transform="translate(204 233.66)" style="--delay:-6.8s;--fall:5.88px;--crest:-0.38px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="6.92" y="-6.92" fill="#21ad9f"/>
+        <rect width="6.55" height="6.92" y="-6.92" fill="url(#shade)"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="6.92" y="-6.92" fill="#18857f"/>
+        <rect width="6.55" height="6.92" y="-6.92" fill="url(#shade)"/></g>
+      </g>
+      <g transform="translate(0 -6.92)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#57e3d0" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<g class="tower" transform="translate(218.4 233.66)" style="--delay:-6.7s;--fall:4.22px;--crest:-0.27px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="4.97" y="-4.97" fill="#21ad9f"/>
+        <rect width="6.55" height="4.97" y="-4.97" fill="url(#shade)"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="4.97" y="-4.97" fill="#18857f"/>
+        <rect width="6.55" height="4.97" y="-4.97" fill="url(#shade)"/></g>
+      </g>
+      <g transform="translate(0 -4.97)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#57e3d0" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<g class="tower" transform="translate(153.6 237.79)" style="--delay:-7.06s;--fall:5.88px;--crest:-0.38px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="6.92" y="-6.92" fill="#21ad9f"/>
+        <rect width="6.55" height="6.92" y="-6.92" fill="url(#shade)"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="6.92" y="-6.92" fill="#18857f"/>
+        <rect width="6.55" height="6.92" y="-6.92" fill="url(#shade)"/></g>
+      </g>
+      <g transform="translate(0 -6.92)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#57e3d0" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<g class="tower" transform="translate(196.8 237.79)" style="--delay:-6.77s;--fall:12.88px;--crest:-0.83px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="15.15" y="-15.15" fill="#42c9b9"/>
+        <rect width="6.55" height="15.15" y="-15.15" fill="url(#shade)"/><path d="M1.2 -4h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.48"/><path d="M1.2 -7.5h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.48"/><path d="M1.2 -11h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.48"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="15.15" y="-15.15" fill="#239e97"/>
+        <rect width="6.55" height="15.15" y="-15.15" fill="url(#shade)"/><path d="M1.2 -4h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.31"/><path d="M1.2 -7.5h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.31"/><path d="M1.2 -11h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.31"/></g>
+      </g>
+      <g transform="translate(0 -15.15)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#83f4df" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<g class="tower" transform="translate(146.4 241.92)" style="--delay:-7.03s;--fall:14.16px;--crest:-0.92px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="16.66" y="-16.66" fill="#42c9b9"/>
+        <rect width="6.55" height="16.66" y="-16.66" fill="url(#shade)"/><path d="M1.2 -4h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.48"/><path d="M1.2 -7.5h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.48"/><path d="M1.2 -11h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.48"/><path d="M1.2 -14.5h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.48"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="16.66" y="-16.66" fill="#239e97"/>
+        <rect width="6.55" height="16.66" y="-16.66" fill="url(#shade)"/><path d="M1.2 -4h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.31"/><path d="M1.2 -7.5h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.31"/><path d="M1.2 -11h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.31"/><path d="M1.2 -14.5h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.31"/></g>
+      </g>
+      <g transform="translate(0 -16.66)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#83f4df" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<g class="tower" transform="translate(204 241.92)" style="--delay:-6.64s;--fall:7.4px;--crest:-0.48px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="8.71" y="-8.71" fill="#42c9b9"/>
+        <rect width="6.55" height="8.71" y="-8.71" fill="url(#shade)"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="8.71" y="-8.71" fill="#239e97"/>
+        <rect width="6.55" height="8.71" y="-8.71" fill="url(#shade)"/></g>
+      </g>
+      <g transform="translate(0 -8.71)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#83f4df" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<g class="tower" transform="translate(168 246.05)" style="--delay:-6.81s;--fall:4.22px;--crest:-0.27px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="4.97" y="-4.97" fill="#21ad9f"/>
+        <rect width="6.55" height="4.97" y="-4.97" fill="url(#shade)"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="4.97" y="-4.97" fill="#18857f"/>
+        <rect width="6.55" height="4.97" y="-4.97" fill="url(#shade)"/></g>
+      </g>
+      <g transform="translate(0 -4.97)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#57e3d0" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<g class="tower" transform="translate(182.4 246.05)" style="--delay:-6.71s;--fall:16.63px;--crest:-1.08px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="19.57" y="-19.57" fill="#63dfc8"/>
+        <rect width="6.55" height="19.57" y="-19.57" fill="url(#shade)"/><path d="M1.2 -4h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.48"/><path d="M1.2 -7.5h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.48"/><path d="M1.2 -11h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.48"/><path d="M1.2 -14.5h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.48"/><path d="M1.2 -18h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.48"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="19.57" y="-19.57" fill="#3cb8aa"/>
+        <rect width="6.55" height="19.57" y="-19.57" fill="url(#shade)"/><path d="M1.2 -4h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.31"/><path d="M1.2 -7.5h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.31"/><path d="M1.2 -11h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.31"/><path d="M1.2 -14.5h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.31"/><path d="M1.2 -18h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.31"/></g>
+      </g>
+      <g transform="translate(0 -19.57)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#a2ffea" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<g class="tower" transform="translate(240 246.05)" style="--delay:-6.32s;--fall:23.66px;--crest:-1.53px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="27.84" y="-27.84" fill="#63dfc8"/>
+        <rect width="6.55" height="27.84" y="-27.84" fill="url(#shade)"/><path d="M1.2 -4h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.48"/><path d="M1.2 -7.5h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.48"/><path d="M1.2 -11h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.48"/><path d="M1.2 -14.5h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.48"/><path d="M1.2 -18h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.48"/><path d="M1.2 -21.5h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.48"/><path d="M1.2 -25h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.48"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="27.84" y="-27.84" fill="#3cb8aa"/>
+        <rect width="6.55" height="27.84" y="-27.84" fill="url(#shade)"/><path d="M1.2 -4h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.31"/><path d="M1.2 -7.5h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.31"/><path d="M1.2 -11h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.31"/><path d="M1.2 -14.5h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.31"/><path d="M1.2 -18h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.31"/><path d="M1.2 -21.5h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.31"/><path d="M1.2 -25h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.31"/></g>
+      </g>
+      <g transform="translate(0 -27.84)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#a2ffea" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<g class="tower" transform="translate(160.8 250.19)" style="--delay:-6.78s;--fall:50.57px;--crest:-3.27px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="59.5" y="-59.5" fill="#7df5da"/>
+        <rect width="6.55" height="59.5" y="-59.5" fill="url(#shade)"/><path d="M1.2 -4h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.48"/><path d="M1.2 -7.5h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.48"/><path d="M1.2 -11h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.48"/><path d="M1.2 -14.5h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.48"/><path d="M1.2 -18h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.48"/><path d="M1.2 -21.5h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.48"/><path d="M1.2 -25h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.48"/><path d="M1.2 -28.5h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.48"/><path d="M1.2 -32h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.48"/><path d="M1.2 -35.5h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.48"/><path d="M1.2 -39h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.48"/><path d="M1.2 -42.5h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.48"/><path d="M1.2 -46h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.48"/><path d="M1.2 -49.5h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.48"/><path d="M1.2 -53h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.48"/><path d="M1.2 -56.5h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.48"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="59.5" y="-59.5" fill="#48c6ba"/>
+        <rect width="6.55" height="59.5" y="-59.5" fill="url(#shade)"/><path d="M1.2 -4h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.31"/><path d="M1.2 -7.5h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.31"/><path d="M1.2 -11h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.31"/><path d="M1.2 -14.5h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.31"/><path d="M1.2 -18h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.31"/><path d="M1.2 -21.5h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.31"/><path d="M1.2 -25h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.31"/><path d="M1.2 -28.5h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.31"/><path d="M1.2 -32h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.31"/><path d="M1.2 -35.5h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.31"/><path d="M1.2 -39h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.31"/><path d="M1.2 -42.5h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.31"/><path d="M1.2 -46h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.31"/><path d="M1.2 -49.5h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.31"/><path d="M1.2 -53h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.31"/><path d="M1.2 -56.5h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.31"/></g>
+      </g>
+      <g transform="translate(0 -59.5)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#d7fff1" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<g class="tower" transform="translate(175.2 250.19)" style="--delay:-6.69s;--fall:12.88px;--crest:-0.83px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="15.15" y="-15.15" fill="#42c9b9"/>
+        <rect width="6.55" height="15.15" y="-15.15" fill="url(#shade)"/><path d="M1.2 -4h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.48"/><path d="M1.2 -7.5h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.48"/><path d="M1.2 -11h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.48"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="15.15" y="-15.15" fill="#239e97"/>
+        <rect width="6.55" height="15.15" y="-15.15" fill="url(#shade)"/><path d="M1.2 -4h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.31"/><path d="M1.2 -7.5h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.31"/><path d="M1.2 -11h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.31"/></g>
+      </g>
+      <g transform="translate(0 -15.15)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#83f4df" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<g class="tower" transform="translate(232.8 250.19)" style="--delay:-6.3s;--fall:4.22px;--crest:-0.27px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="4.97" y="-4.97" fill="#21ad9f"/>
+        <rect width="6.55" height="4.97" y="-4.97" fill="url(#shade)"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="4.97" y="-4.97" fill="#18857f"/>
+        <rect width="6.55" height="4.97" y="-4.97" fill="url(#shade)"/></g>
+      </g>
+      <g transform="translate(0 -4.97)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#57e3d0" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<g class="tower" transform="translate(225.6 254.32)" style="--delay:-6.27s;--fall:17.85px;--crest:-1.16px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="21" y="-21" fill="#63dfc8"/>
+        <rect width="6.55" height="21" y="-21" fill="url(#shade)"/><path d="M1.2 -4h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.48"/><path d="M1.2 -7.5h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.48"/><path d="M1.2 -11h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.48"/><path d="M1.2 -14.5h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.48"/><path d="M1.2 -18h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.48"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="21" y="-21" fill="#3cb8aa"/>
+        <rect width="6.55" height="21" y="-21" fill="url(#shade)"/><path d="M1.2 -4h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.31"/><path d="M1.2 -7.5h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.31"/><path d="M1.2 -11h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.31"/><path d="M1.2 -14.5h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.31"/><path d="M1.2 -18h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.31"/></g>
+      </g>
+      <g transform="translate(0 -21)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#a2ffea" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<g class="tower" transform="translate(211.2 262.59)" style="--delay:-6.21s;--fall:5.88px;--crest:-0.38px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="6.92" y="-6.92" fill="#21ad9f"/>
+        <rect width="6.55" height="6.92" y="-6.92" fill="url(#shade)"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="6.92" y="-6.92" fill="#18857f"/>
+        <rect width="6.55" height="6.92" y="-6.92" fill="url(#shade)"/></g>
+      </g>
+      <g transform="translate(0 -6.92)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#57e3d0" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<g class="tower" transform="translate(225.6 262.59)" style="--delay:-6.12s;--fall:5.88px;--crest:-0.38px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="6.92" y="-6.92" fill="#21ad9f"/>
+        <rect width="6.55" height="6.92" y="-6.92" fill="url(#shade)"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="6.92" y="-6.92" fill="#18857f"/>
+        <rect width="6.55" height="6.92" y="-6.92" fill="url(#shade)"/></g>
+      </g>
+      <g transform="translate(0 -6.92)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#57e3d0" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<g class="tower" transform="translate(211.2 270.85)" style="--delay:-6.06s;--fall:4.22px;--crest:-0.27px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="4.97" y="-4.97" fill="#21ad9f"/>
+        <rect width="6.55" height="4.97" y="-4.97" fill="url(#shade)"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="4.97" y="-4.97" fill="#18857f"/>
+        <rect width="6.55" height="4.97" y="-4.97" fill="url(#shade)"/></g>
+      </g>
+      <g transform="translate(0 -4.97)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#57e3d0" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<g class="tower" transform="translate(304.8 283.25)" style="--delay:-5.2s;--fall:4.22px;--crest:-0.27px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="4.97" y="-4.97" fill="#21ad9f"/>
+        <rect width="6.55" height="4.97" y="-4.97" fill="url(#shade)"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="4.97" y="-4.97" fill="#18857f"/>
+        <rect width="6.55" height="4.97" y="-4.97" fill="url(#shade)"/></g>
+      </g>
+      <g transform="translate(0 -4.97)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#57e3d0" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<g class="tower" transform="translate(254.4 287.38)" style="--delay:-5.46s;--fall:10.23px;--crest:-0.66px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="12.04" y="-12.04" fill="#42c9b9"/>
+        <rect width="6.55" height="12.04" y="-12.04" fill="url(#shade)"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="12.04" y="-12.04" fill="#239e97"/>
+        <rect width="6.55" height="12.04" y="-12.04" fill="url(#shade)"/></g>
+      </g>
+      <g transform="translate(0 -12.04)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#83f4df" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<g class="tower" transform="translate(268.8 287.38)" style="--delay:-5.37s;--fall:4.22px;--crest:-0.27px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="4.97" y="-4.97" fill="#21ad9f"/>
+        <rect width="6.55" height="4.97" y="-4.97" fill="url(#shade)"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="4.97" y="-4.97" fill="#18857f"/>
+        <rect width="6.55" height="4.97" y="-4.97" fill="url(#shade)"/></g>
+      </g>
+      <g transform="translate(0 -4.97)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#57e3d0" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<g class="tower" transform="translate(247.2 291.52)" style="--delay:-5.44s;--fall:10.23px;--crest:-0.66px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="12.04" y="-12.04" fill="#42c9b9"/>
+        <rect width="6.55" height="12.04" y="-12.04" fill="url(#shade)"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="12.04" y="-12.04" fill="#239e97"/>
+        <rect width="6.55" height="12.04" y="-12.04" fill="url(#shade)"/></g>
+      </g>
+      <g transform="translate(0 -12.04)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#83f4df" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<g class="tower" transform="translate(276 291.52)" style="--delay:-5.24s;--fall:4.22px;--crest:-0.27px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="4.97" y="-4.97" fill="#21ad9f"/>
+        <rect width="6.55" height="4.97" y="-4.97" fill="url(#shade)"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="4.97" y="-4.97" fill="#18857f"/>
+        <rect width="6.55" height="4.97" y="-4.97" fill="url(#shade)"/></g>
+      </g>
+      <g transform="translate(0 -4.97)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#57e3d0" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<g class="tower" transform="translate(290.4 291.52)" style="--delay:-5.14s;--fall:5.88px;--crest:-0.38px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="6.92" y="-6.92" fill="#21ad9f"/>
+        <rect width="6.55" height="6.92" y="-6.92" fill="url(#shade)"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="6.92" y="-6.92" fill="#18857f"/>
+        <rect width="6.55" height="6.92" y="-6.92" fill="url(#shade)"/></g>
+      </g>
+      <g transform="translate(0 -6.92)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#57e3d0" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<g class="tower" transform="translate(240 295.65)" style="--delay:-5.41s;--fall:5.88px;--crest:-0.38px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="6.92" y="-6.92" fill="#21ad9f"/>
+        <rect width="6.55" height="6.92" y="-6.92" fill="url(#shade)"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="6.92" y="-6.92" fill="#18857f"/>
+        <rect width="6.55" height="6.92" y="-6.92" fill="url(#shade)"/></g>
+      </g>
+      <g transform="translate(0 -6.92)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#57e3d0" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<g class="tower" transform="translate(276 299.78)" style="--delay:-5.09s;--fall:5.88px;--crest:-0.38px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="6.92" y="-6.92" fill="#21ad9f"/>
+        <rect width="6.55" height="6.92" y="-6.92" fill="url(#shade)"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="6.92" y="-6.92" fill="#18857f"/>
+        <rect width="6.55" height="6.92" y="-6.92" fill="url(#shade)"/></g>
+      </g>
+      <g transform="translate(0 -6.92)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#57e3d0" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<g class="tower" transform="translate(304.8 299.78)" style="--delay:-4.89s;--fall:7.4px;--crest:-0.48px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="8.71" y="-8.71" fill="#42c9b9"/>
+        <rect width="6.55" height="8.71" y="-8.71" fill="url(#shade)"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="8.71" y="-8.71" fill="#239e97"/>
+        <rect width="6.55" height="8.71" y="-8.71" fill="url(#shade)"/></g>
+      </g>
+      <g transform="translate(0 -8.71)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#83f4df" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<g class="tower" transform="translate(333.6 299.78)" style="--delay:-4.7s;--fall:11.58px;--crest:-0.75px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="13.62" y="-13.62" fill="#42c9b9"/>
+        <rect width="6.55" height="13.62" y="-13.62" fill="url(#shade)"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="13.62" y="-13.62" fill="#239e97"/>
+        <rect width="6.55" height="13.62" y="-13.62" fill="url(#shade)"/></g>
+      </g>
+      <g transform="translate(0 -13.62)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#83f4df" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<g class="tower" transform="translate(268.8 303.91)" style="--delay:-5.06s;--fall:5.88px;--crest:-0.38px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="6.92" y="-6.92" fill="#21ad9f"/>
+        <rect width="6.55" height="6.92" y="-6.92" fill="url(#shade)"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="6.92" y="-6.92" fill="#18857f"/>
+        <rect width="6.55" height="6.92" y="-6.92" fill="url(#shade)"/></g>
+      </g>
+      <g transform="translate(0 -6.92)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#57e3d0" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<g class="tower" transform="translate(283.2 303.91)" style="--delay:-4.96s;--fall:8.85px;--crest:-0.57px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="10.41" y="-10.41" fill="#42c9b9"/>
+        <rect width="6.55" height="10.41" y="-10.41" fill="url(#shade)"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="10.41" y="-10.41" fill="#239e97"/>
+        <rect width="6.55" height="10.41" y="-10.41" fill="url(#shade)"/></g>
+      </g>
+      <g transform="translate(0 -10.41)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#83f4df" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<g class="tower" transform="translate(276 308.05)" style="--delay:-4.94s;--fall:10.23px;--crest:-0.66px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="12.04" y="-12.04" fill="#42c9b9"/>
+        <rect width="6.55" height="12.04" y="-12.04" fill="url(#shade)"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="12.04" y="-12.04" fill="#239e97"/>
+        <rect width="6.55" height="12.04" y="-12.04" fill="url(#shade)"/></g>
+      </g>
+      <g transform="translate(0 -12.04)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#83f4df" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<g class="tower" transform="translate(290.4 308.05)" style="--delay:-4.84s;--fall:8.85px;--crest:-0.57px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="10.41" y="-10.41" fill="#42c9b9"/>
+        <rect width="6.55" height="10.41" y="-10.41" fill="url(#shade)"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="10.41" y="-10.41" fill="#239e97"/>
+        <rect width="6.55" height="10.41" y="-10.41" fill="url(#shade)"/></g>
+      </g>
+      <g transform="translate(0 -10.41)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#83f4df" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<g class="tower" transform="translate(304.8 308.05)" style="--delay:-4.74s;--fall:7.4px;--crest:-0.48px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="8.71" y="-8.71" fill="#42c9b9"/>
+        <rect width="6.55" height="8.71" y="-8.71" fill="url(#shade)"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="8.71" y="-8.71" fill="#239e97"/>
+        <rect width="6.55" height="8.71" y="-8.71" fill="url(#shade)"/></g>
+      </g>
+      <g transform="translate(0 -8.71)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#83f4df" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<g class="tower" transform="translate(333.6 308.05)" style="--delay:-4.55s;--fall:4.22px;--crest:-0.27px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="4.97" y="-4.97" fill="#21ad9f"/>
+        <rect width="6.55" height="4.97" y="-4.97" fill="url(#shade)"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="4.97" y="-4.97" fill="#18857f"/>
+        <rect width="6.55" height="4.97" y="-4.97" fill="url(#shade)"/></g>
+      </g>
+      <g transform="translate(0 -4.97)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#57e3d0" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<g class="tower" transform="translate(268.8 312.18)" style="--delay:-4.91s;--fall:5.88px;--crest:-0.38px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="6.92" y="-6.92" fill="#21ad9f"/>
+        <rect width="6.55" height="6.92" y="-6.92" fill="url(#shade)"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="6.92" y="-6.92" fill="#18857f"/>
+        <rect width="6.55" height="6.92" y="-6.92" fill="url(#shade)"/></g>
+      </g>
+      <g transform="translate(0 -6.92)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#57e3d0" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<g class="tower" transform="translate(283.2 312.18)" style="--delay:-4.81s;--fall:10.23px;--crest:-0.66px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="12.04" y="-12.04" fill="#42c9b9"/>
+        <rect width="6.55" height="12.04" y="-12.04" fill="url(#shade)"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="12.04" y="-12.04" fill="#239e97"/>
+        <rect width="6.55" height="12.04" y="-12.04" fill="url(#shade)"/></g>
+      </g>
+      <g transform="translate(0 -12.04)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#83f4df" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<g class="tower" transform="translate(312 312.18)" style="--delay:-4.62s;--fall:10.23px;--crest:-0.66px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="12.04" y="-12.04" fill="#42c9b9"/>
+        <rect width="6.55" height="12.04" y="-12.04" fill="url(#shade)"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="12.04" y="-12.04" fill="#239e97"/>
+        <rect width="6.55" height="12.04" y="-12.04" fill="url(#shade)"/></g>
+      </g>
+      <g transform="translate(0 -12.04)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#83f4df" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<g class="tower" transform="translate(340.8 312.18)" style="--delay:-4.42s;--fall:4.22px;--crest:-0.27px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="4.97" y="-4.97" fill="#21ad9f"/>
+        <rect width="6.55" height="4.97" y="-4.97" fill="url(#shade)"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="4.97" y="-4.97" fill="#18857f"/>
+        <rect width="6.55" height="4.97" y="-4.97" fill="url(#shade)"/></g>
+      </g>
+      <g transform="translate(0 -4.97)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#57e3d0" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<g class="tower" transform="translate(290.4 316.31)" style="--delay:-4.69s;--fall:4.22px;--crest:-0.27px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="4.97" y="-4.97" fill="#21ad9f"/>
+        <rect width="6.55" height="4.97" y="-4.97" fill="url(#shade)"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="4.97" y="-4.97" fill="#18857f"/>
+        <rect width="6.55" height="4.97" y="-4.97" fill="url(#shade)"/></g>
+      </g>
+      <g transform="translate(0 -4.97)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#57e3d0" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<g class="tower" transform="translate(333.6 316.31)" style="--delay:-4.39s;--fall:5.88px;--crest:-0.38px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="6.92" y="-6.92" fill="#21ad9f"/>
+        <rect width="6.55" height="6.92" y="-6.92" fill="url(#shade)"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="6.92" y="-6.92" fill="#18857f"/>
+        <rect width="6.55" height="6.92" y="-6.92" fill="url(#shade)"/></g>
+      </g>
+      <g transform="translate(0 -6.92)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#57e3d0" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<g class="tower" transform="translate(348 316.31)" style="--delay:-4.3s;--fall:11.58px;--crest:-0.75px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="13.62" y="-13.62" fill="#42c9b9"/>
+        <rect width="6.55" height="13.62" y="-13.62" fill="url(#shade)"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="13.62" y="-13.62" fill="#239e97"/>
+        <rect width="6.55" height="13.62" y="-13.62" fill="url(#shade)"/></g>
+      </g>
+      <g transform="translate(0 -13.62)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#83f4df" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<g class="tower" transform="translate(362.4 316.31)" style="--delay:-4.2s;--fall:4.22px;--crest:-0.27px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="4.97" y="-4.97" fill="#21ad9f"/>
+        <rect width="6.55" height="4.97" y="-4.97" fill="url(#shade)"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="4.97" y="-4.97" fill="#18857f"/>
+        <rect width="6.55" height="4.97" y="-4.97" fill="url(#shade)"/></g>
+      </g>
+      <g transform="translate(0 -4.97)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#57e3d0" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<g class="tower" transform="translate(297.6 320.44)" style="--delay:-4.56s;--fall:10.23px;--crest:-0.66px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="12.04" y="-12.04" fill="#42c9b9"/>
+        <rect width="6.55" height="12.04" y="-12.04" fill="url(#shade)"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="12.04" y="-12.04" fill="#239e97"/>
+        <rect width="6.55" height="12.04" y="-12.04" fill="url(#shade)"/></g>
+      </g>
+      <g transform="translate(0 -12.04)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#83f4df" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<g class="tower" transform="translate(355.2 320.44)" style="--delay:-4.17s;--fall:24.79px;--crest:-1.6px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="29.16" y="-29.16" fill="#63dfc8"/>
+        <rect width="6.55" height="29.16" y="-29.16" fill="url(#shade)"/><path d="M1.2 -4h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.48"/><path d="M1.2 -7.5h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.48"/><path d="M1.2 -11h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.48"/><path d="M1.2 -14.5h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.48"/><path d="M1.2 -18h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.48"/><path d="M1.2 -21.5h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.48"/><path d="M1.2 -25h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.48"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="29.16" y="-29.16" fill="#3cb8aa"/>
+        <rect width="6.55" height="29.16" y="-29.16" fill="url(#shade)"/><path d="M1.2 -4h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.31"/><path d="M1.2 -7.5h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.31"/><path d="M1.2 -11h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.31"/><path d="M1.2 -14.5h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.31"/><path d="M1.2 -18h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.31"/><path d="M1.2 -21.5h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.31"/><path d="M1.2 -25h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.31"/></g>
+      </g>
+      <g transform="translate(0 -29.16)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#a2ffea" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<g class="tower" transform="translate(304.8 324.58)" style="--delay:-4.44s;--fall:7.4px;--crest:-0.48px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="8.71" y="-8.71" fill="#42c9b9"/>
+        <rect width="6.55" height="8.71" y="-8.71" fill="url(#shade)"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="8.71" y="-8.71" fill="#239e97"/>
+        <rect width="6.55" height="8.71" y="-8.71" fill="url(#shade)"/></g>
+      </g>
+      <g transform="translate(0 -8.71)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#83f4df" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<g class="tower" transform="translate(333.6 324.58)" style="--delay:-4.24s;--fall:10.23px;--crest:-0.66px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="12.04" y="-12.04" fill="#42c9b9"/>
+        <rect width="6.55" height="12.04" y="-12.04" fill="url(#shade)"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="12.04" y="-12.04" fill="#239e97"/>
+        <rect width="6.55" height="12.04" y="-12.04" fill="url(#shade)"/></g>
+      </g>
+      <g transform="translate(0 -12.04)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#83f4df" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<g class="tower" transform="translate(348 324.58)" style="--delay:-4.14s;--fall:7.4px;--crest:-0.48px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="8.71" y="-8.71" fill="#42c9b9"/>
+        <rect width="6.55" height="8.71" y="-8.71" fill="url(#shade)"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="8.71" y="-8.71" fill="#239e97"/>
+        <rect width="6.55" height="8.71" y="-8.71" fill="url(#shade)"/></g>
+      </g>
+      <g transform="translate(0 -8.71)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#83f4df" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<g class="tower" transform="translate(362.4 324.58)" style="--delay:-4.05s;--fall:5.88px;--crest:-0.38px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="6.92" y="-6.92" fill="#21ad9f"/>
+        <rect width="6.55" height="6.92" y="-6.92" fill="url(#shade)"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="6.92" y="-6.92" fill="#18857f"/>
+        <rect width="6.55" height="6.92" y="-6.92" fill="url(#shade)"/></g>
+      </g>
+      <g transform="translate(0 -6.92)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#57e3d0" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<g class="tower" transform="translate(376.8 324.58)" style="--delay:-3.95s;--fall:7.4px;--crest:-0.48px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="8.71" y="-8.71" fill="#42c9b9"/>
+        <rect width="6.55" height="8.71" y="-8.71" fill="url(#shade)"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="8.71" y="-8.71" fill="#239e97"/>
+        <rect width="6.55" height="8.71" y="-8.71" fill="url(#shade)"/></g>
+      </g>
+      <g transform="translate(0 -8.71)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#83f4df" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<g class="tower" transform="translate(355.2 328.71)" style="--delay:-4.02s;--fall:5.88px;--crest:-0.38px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="6.92" y="-6.92" fill="#21ad9f"/>
+        <rect width="6.55" height="6.92" y="-6.92" fill="url(#shade)"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="6.92" y="-6.92" fill="#18857f"/>
+        <rect width="6.55" height="6.92" y="-6.92" fill="url(#shade)"/></g>
+      </g>
+      <g transform="translate(0 -6.92)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#57e3d0" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<g class="tower" transform="translate(405.6 349.37)" style="--delay:-3.3s;--fall:16.63px;--crest:-1.08px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="19.57" y="-19.57" fill="#63dfc8"/>
+        <rect width="6.55" height="19.57" y="-19.57" fill="url(#shade)"/><path d="M1.2 -4h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.48"/><path d="M1.2 -7.5h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.48"/><path d="M1.2 -11h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.48"/><path d="M1.2 -14.5h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.48"/><path d="M1.2 -18h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.48"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="19.57" y="-19.57" fill="#3cb8aa"/>
+        <rect width="6.55" height="19.57" y="-19.57" fill="url(#shade)"/><path d="M1.2 -4h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.31"/><path d="M1.2 -7.5h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.31"/><path d="M1.2 -11h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.31"/><path d="M1.2 -14.5h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.31"/><path d="M1.2 -18h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.31"/></g>
+      </g>
+      <g transform="translate(0 -19.57)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#a2ffea" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<g class="tower" transform="translate(369.6 353.51)" style="--delay:-3.46s;--fall:4.22px;--crest:-0.27px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="4.97" y="-4.97" fill="#21ad9f"/>
+        <rect width="6.55" height="4.97" y="-4.97" fill="url(#shade)"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="4.97" y="-4.97" fill="#18857f"/>
+        <rect width="6.55" height="4.97" y="-4.97" fill="url(#shade)"/></g>
+      </g>
+      <g transform="translate(0 -4.97)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#57e3d0" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<g class="tower" transform="translate(384 361.77)" style="--delay:-3.21s;--fall:14.16px;--crest:-0.92px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="16.66" y="-16.66" fill="#42c9b9"/>
+        <rect width="6.55" height="16.66" y="-16.66" fill="url(#shade)"/><path d="M1.2 -4h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.48"/><path d="M1.2 -7.5h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.48"/><path d="M1.2 -11h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.48"/><path d="M1.2 -14.5h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.48"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="16.66" y="-16.66" fill="#239e97"/>
+        <rect width="6.55" height="16.66" y="-16.66" fill="url(#shade)"/><path d="M1.2 -4h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.31"/><path d="M1.2 -7.5h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.31"/><path d="M1.2 -11h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.31"/><path d="M1.2 -14.5h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.31"/></g>
+      </g>
+      <g transform="translate(0 -16.66)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#83f4df" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<g class="tower" transform="translate(427.2 361.77)" style="--delay:-2.92s;--fall:5.88px;--crest:-0.38px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="6.92" y="-6.92" fill="#21ad9f"/>
+        <rect width="6.55" height="6.92" y="-6.92" fill="url(#shade)"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="6.92" y="-6.92" fill="#18857f"/>
+        <rect width="6.55" height="6.92" y="-6.92" fill="url(#shade)"/></g>
+      </g>
+      <g transform="translate(0 -6.92)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#57e3d0" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<g class="tower" transform="translate(376.8 365.91)" style="--delay:-3.19s;--fall:10.23px;--crest:-0.66px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="12.04" y="-12.04" fill="#42c9b9"/>
+        <rect width="6.55" height="12.04" y="-12.04" fill="url(#shade)"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="12.04" y="-12.04" fill="#239e97"/>
+        <rect width="6.55" height="12.04" y="-12.04" fill="url(#shade)"/></g>
+      </g>
+      <g transform="translate(0 -12.04)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#83f4df" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<g class="tower" transform="translate(405.6 365.91)" style="--delay:-2.99s;--fall:5.88px;--crest:-0.38px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="6.92" y="-6.92" fill="#21ad9f"/>
+        <rect width="6.55" height="6.92" y="-6.92" fill="url(#shade)"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="6.92" y="-6.92" fill="#18857f"/>
+        <rect width="6.55" height="6.92" y="-6.92" fill="url(#shade)"/></g>
+      </g>
+      <g transform="translate(0 -6.92)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#57e3d0" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<g class="tower" transform="translate(398.4 370.04)" style="--delay:-2.96s;--fall:5.88px;--crest:-0.38px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="6.92" y="-6.92" fill="#21ad9f"/>
+        <rect width="6.55" height="6.92" y="-6.92" fill="url(#shade)"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="6.92" y="-6.92" fill="#18857f"/>
+        <rect width="6.55" height="6.92" y="-6.92" fill="url(#shade)"/></g>
+      </g>
+      <g transform="translate(0 -6.92)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#57e3d0" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<g class="tower" transform="translate(441.6 370.04)" style="--delay:-2.67s;--fall:5.88px;--crest:-0.38px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="6.92" y="-6.92" fill="#21ad9f"/>
+        <rect width="6.55" height="6.92" y="-6.92" fill="url(#shade)"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="6.92" y="-6.92" fill="#18857f"/>
+        <rect width="6.55" height="6.92" y="-6.92" fill="url(#shade)"/></g>
+      </g>
+      <g transform="translate(0 -6.92)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#57e3d0" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<g class="tower" transform="translate(391.2 374.17)" style="--delay:-2.94s;--fall:15.41px;--crest:-1px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="18.13" y="-18.13" fill="#63dfc8"/>
+        <rect width="6.55" height="18.13" y="-18.13" fill="url(#shade)"/><path d="M1.2 -4h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.48"/><path d="M1.2 -7.5h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.48"/><path d="M1.2 -11h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.48"/><path d="M1.2 -14.5h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.48"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="18.13" y="-18.13" fill="#3cb8aa"/>
+        <rect width="6.55" height="18.13" y="-18.13" fill="url(#shade)"/><path d="M1.2 -4h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.31"/><path d="M1.2 -7.5h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.31"/><path d="M1.2 -11h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.31"/><path d="M1.2 -14.5h4.15" stroke="#dbfff1" stroke-width=".65" opacity="0.31"/></g>
+      </g>
+      <g transform="translate(0 -18.13)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#a2ffea" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<g class="tower" transform="translate(405.6 374.17)" style="--delay:-2.84s;--fall:5.88px;--crest:-0.38px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="6.92" y="-6.92" fill="#21ad9f"/>
+        <rect width="6.55" height="6.92" y="-6.92" fill="url(#shade)"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="6.92" y="-6.92" fill="#18857f"/>
+        <rect width="6.55" height="6.92" y="-6.92" fill="url(#shade)"/></g>
+      </g>
+      <g transform="translate(0 -6.92)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#57e3d0" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<g class="tower" transform="translate(398.4 378.3)" style="--delay:-2.81s;--fall:8.85px;--crest:-0.57px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="10.41" y="-10.41" fill="#42c9b9"/>
+        <rect width="6.55" height="10.41" y="-10.41" fill="url(#shade)"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="10.41" y="-10.41" fill="#239e97"/>
+        <rect width="6.55" height="10.41" y="-10.41" fill="url(#shade)"/></g>
+      </g>
+      <g transform="translate(0 -10.41)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#83f4df" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<g class="tower" transform="translate(412.8 378.3)" style="--delay:-2.71s;--fall:7.4px;--crest:-0.48px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="8.71" y="-8.71" fill="#42c9b9"/>
+        <rect width="6.55" height="8.71" y="-8.71" fill="url(#shade)"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="8.71" y="-8.71" fill="#239e97"/>
+        <rect width="6.55" height="8.71" y="-8.71" fill="url(#shade)"/></g>
+      </g>
+      <g transform="translate(0 -8.71)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#83f4df" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<g class="tower" transform="translate(391.2 382.44)" style="--delay:-2.78s;--fall:11.58px;--crest:-0.75px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="13.62" y="-13.62" fill="#42c9b9"/>
+        <rect width="6.55" height="13.62" y="-13.62" fill="url(#shade)"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="13.62" y="-13.62" fill="#239e97"/>
+        <rect width="6.55" height="13.62" y="-13.62" fill="url(#shade)"/></g>
+      </g>
+      <g transform="translate(0 -13.62)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#83f4df" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<g class="tower" transform="translate(398.4 386.57)" style="--delay:-2.66s;--fall:4.22px;--crest:-0.27px">
+      <g transform="matrix(1 0.57 0 1 -6.55 0)">
+        <g class="wall" ><rect width="6.55" height="4.97" y="-4.97" fill="#21ad9f"/>
+        <rect width="6.55" height="4.97" y="-4.97" fill="url(#shade)"/></g>
+      </g><g transform="matrix(1 -0.57 0 1 0 3.76)">
+        <g class="wall" ><rect width="6.55" height="4.97" y="-4.97" fill="#18857f"/>
+        <rect width="6.55" height="4.97" y="-4.97" fill="url(#shade)"/></g>
+      </g>
+      <g transform="translate(0 -4.97)">
+        <g class="cap"><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#57e3d0" stroke="#b2ffed" stroke-width=".43" stroke-opacity=".72"/>
+          <g class="glow" opacity="0"><circle r="15.12" fill="url(#halo)"/><path d="M0 -3.76 6.55 0 0 3.76 -6.55 0Z" fill="#eafffb"/></g>
+        </g>
+      </g>
+    </g>
+<text x="23" y="34" fill="#77e1cf" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="13" font-weight="700" letter-spacing="1.7">CONTRIBUTION CITY</text><text x="22" y="78" fill="#e2fff8" font-family="Inter, -apple-system, Segoe UI, Arial, sans-serif" font-size="40" font-weight="820" letter-spacing="-1.3">329</text><text x="23" y="103" fill="#a6eada" font-family="Inter, -apple-system, Segoe UI, Arial, sans-serif" font-size="14.1" font-weight="550" letter-spacing="0">contributions in the last year</text><text x="284" y="62" fill="#b7fff0" font-family="Inter, -apple-system, Segoe UI, Arial, sans-serif" font-size="15" font-weight="650" letter-spacing="0">76 active days</text><text x="284" y="89" fill="#93e4d4" font-family="Inter, -apple-system, Segoe UI, Arial, sans-serif" font-size="14" font-weight="550" letter-spacing="0">42 on my busiest day</text>
+<text x="23" y="401" fill="#7cdecd" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="13.5" font-weight="600" letter-spacing="0.3">@Gurmit147</text><text x="23" y="424" fill="#85c9bd" font-family="Inter, -apple-system, Segoe UI, Arial, sans-serif" font-size="13" font-weight="470" letter-spacing="0">One tower per active day</text>
+</svg>
