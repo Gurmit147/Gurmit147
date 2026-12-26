@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="312" viewBox="0 0 960 312" role="img">
-  <title>My stack · 11 technologies</title>
+  <title>My stack · 10 technologies</title>
   <desc>Python, HTML, JavaScript, CSS, Visual Basic, Java, C++, PHP, Jupyter, TypeScript</desc>
   <defs>
     <linearGradient id="surface" x2=".35" y2="1"><stop stop-color="#271719"/><stop offset="1" stop-color="#190f13"/></linearGradient>
@@ -15,84 +15,85 @@
   </style>
   <rect x="1" y="1" width="958" height="310" rx="22" fill="url(#frame)" stroke="#5b3138" stroke-width="1.25"/>
   <rect x="36" y="33" width="7" height="7" rx="1.2" fill="#fd6064"/>
-  <text x="54" y="44" fill="#fff1ee" font-family="Inter, -apple-system, Segoe UI, Arial, sans-serif" font-size="23" font-weight="760" text-anchor="start">stack</text><text x="148" y="43" fill="#d7bbc2" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="17.5" font-weight="500" text-anchor="start">ls ~/stack | wc -l</text><text x="353" y="43" fill="#ff9393" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="18" font-weight="700" text-anchor="start">11</text>
+  <text x="54" y="44" fill="#fff1ee" font-family="Inter, -apple-system, Segoe UI, Arial, sans-serif" font-size="23" font-weight="760" text-anchor="start">stack</text><text x="148" y="43" fill="#d7bbc2" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="17.5" font-weight="500" text-anchor="start">ls ~/stack | wc -l</text><text x="353" y="43" fill="#ff9393" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="18" font-weight="700" text-anchor="start">10</text>
   <g transform="translate(36.5 70)">
         <g class="lift" style="animation-delay:-9.2s" >
-          <rect x="0" y="0" rx="13" width="137" height="102" fill="url(#surface)" stroke="#613636" stroke-opacity=".34"/>
+          <rect x="0" y="0" rx="13" width="167" height="102" fill="url(#surface)" stroke="#613636" stroke-opacity=".34"/>
           <g class="lit" style="animation-delay:-9.2s" >
-            <rect x=".8" y=".8" rx="12" width="135.4" height="100.4" fill="#5aa6ed" fill-opacity=".07" stroke="#5aa6ed" stroke-opacity=".83" stroke-width="1.6"/>
-            <rect x="54.5" y=".3" rx="1.5" width="28" height="2.6" fill="#5aa6ed" />
+            <rect x=".8" y=".8" rx="12" width="165.4" height="100.4" fill="#5aa6ed" fill-opacity=".07" stroke="#5aa6ed" stroke-opacity=".83" stroke-width="1.6"/>
+            <rect x="69.5" y=".3" rx="1.5" width="28" height="2.6" fill="#5aa6ed" />
           </g>
-          <g transform="translate(45.5 13) scale(0.71875)"><path d="M31 3Q17 3 17 11V19H32V21.5H12Q3 21.5 3 34Q3 47 12 47H15V40Q15 30.7 25 30.7H40Q47 30.7 47 23V11Q47 3 31 3ZM24 8A2.6 2.6 0 1 1 24 13.2A2.6 2.6 0 0 1 24 8Z" fill="#4e9bdb"/><g transform="rotate(180 32 32)"><path d="M31 3Q17 3 17 11V19H32V21.5H12Q3 21.5 3 34Q3 47 12 47H15V40Q15 30.7 25 30.7H40Q47 30.7 47 23V11Q47 3 31 3ZM24 8A2.6 2.6 0 1 1 24 13.2A2.6 2.6 0 0 1 24 8Z" fill="#ffda5e"/></g></g>
-          <text x="68.5" y="82" fill="#f9eef0" font-family="Inter, -apple-system, Segoe UI, Arial, sans-serif" font-size="16.5" font-weight="700" text-anchor="middle">Python</text>
+          <g transform="translate(60.5 13) scale(0.71875)"><path d="M31 3Q17 3 17 11V19H32V21.5H12Q3 21.5 3 34Q3 47 12 47H15V40Q15 30.7 25 30.7H40Q47 30.7 47 23V11Q47 3 31 3ZM24 8A2.6 2.6 0 1 1 24 13.2A2.6 2.6 0 0 1 24 8Z" fill="#4e9bdb"/><g transform="rotate(180 32 32)"><path d="M31 3Q17 3 17 11V19H32V21.5H12Q3 21.5 3 34Q3 47 12 47H15V40Q15 30.7 25 30.7H40Q47 30.7 47 23V11Q47 3 31 3ZM24 8A2.6 2.6 0 1 1 24 13.2A2.6 2.6 0 0 1 24 8Z" fill="#ffda5e"/></g></g>
+          <text x="83.5" y="82" fill="#f9eef0" font-family="Inter, -apple-system, Segoe UI, Arial, sans-serif" font-size="16.5" font-weight="700" text-anchor="middle">Python</text>
         </g>
       </g>
-<g transform="translate(186.5 70)">
-        <g class="lift" style="animation-delay:-8.364s" >
-          <rect x="0" y="0" rx="13" width="137" height="102" fill="url(#surface)" stroke="#613636" stroke-opacity=".34"/>
-          <g class="lit" style="animation-delay:-8.364s" >
-            <rect x=".8" y=".8" rx="12" width="135.4" height="100.4" fill="#ff7343" fill-opacity=".07" stroke="#ff7343" stroke-opacity=".83" stroke-width="1.6"/>
-            <rect x="54.5" y=".3" rx="1.5" width="28" height="2.6" fill="#ff7343" />
+<g transform="translate(216.5 70)">
+        <g class="lift" style="animation-delay:-8.28s" >
+          <rect x="0" y="0" rx="13" width="167" height="102" fill="url(#surface)" stroke="#613636" stroke-opacity=".34"/>
+          <g class="lit" style="animation-delay:-8.28s" >
+            <rect x=".8" y=".8" rx="12" width="165.4" height="100.4" fill="#ff7343" fill-opacity=".07" stroke="#ff7343" stroke-opacity=".83" stroke-width="1.6"/>
+            <rect x="69.5" y=".3" rx="1.5" width="28" height="2.6" fill="#ff7343" />
           </g>
-          <g transform="translate(45.5 13) scale(0.71875)"><path d="M6 3H58L53.5 54 32 61 10.5 54Z" fill="#ed4f22"/><path d="M32 7H53L49 50 32 55Z" fill="#ff6938"/><path d="M16 14H49L48.4 21H24L24.5 27H48L46 46 32 50 18 46 17.2 36H24L24.5 41 32 43 39.6 41 40.3 33H17.5Z" fill="#fff"/></g>
-          <text x="68.5" y="82" fill="#f9eef0" font-family="Inter, -apple-system, Segoe UI, Arial, sans-serif" font-size="16.5" font-weight="700" text-anchor="middle">HTML</text>
+          <g transform="translate(60.5 13) scale(0.71875)"><path d="M6 3H58L53.5 54 32 61 10.5 54Z" fill="#ed4f22"/><path d="M32 7H53L49 50 32 55Z" fill="#ff6938"/><path d="M16 14H49L48.4 21H24L24.5 27H48L46 46 32 50 18 46 17.2 36H24L24.5 41 32 43 39.6 41 40.3 33H17.5Z" fill="#fff"/></g>
+          <text x="83.5" y="82" fill="#f9eef0" font-family="Inter, -apple-system, Segoe UI, Arial, sans-serif" font-size="16.5" font-weight="700" text-anchor="middle">HTML</text>
         </g>
       </g>
-<g transform="translate(336.5 70)">
-        <g class="lift" style="animation-delay:-7.527s" >
-          <rect x="0" y="0" rx="13" width="137" height="102" fill="url(#surface)" stroke="#613636" stroke-opacity=".34"/>
-          <g class="lit" style="animation-delay:-7.527s" >
-            <rect x=".8" y=".8" rx="12" width="135.4" height="100.4" fill="#f7df1e" fill-opacity=".07" stroke="#f7df1e" stroke-opacity=".83" stroke-width="1.6"/>
-            <rect x="54.5" y=".3" rx="1.5" width="28" height="2.6" fill="#f7df1e" />
+<g transform="translate(396.5 70)">
+        <g class="lift" style="animation-delay:-7.36s" >
+          <rect x="0" y="0" rx="13" width="167" height="102" fill="url(#surface)" stroke="#613636" stroke-opacity=".34"/>
+          <g class="lit" style="animation-delay:-7.36s" >
+            <rect x=".8" y=".8" rx="12" width="165.4" height="100.4" fill="#f7df1e" fill-opacity=".07" stroke="#f7df1e" stroke-opacity=".83" stroke-width="1.6"/>
+            <rect x="69.5" y=".3" rx="1.5" width="28" height="2.6" fill="#f7df1e" />
           </g>
-          <g transform="translate(45.5 13) scale(0.71875)"><rect x="4" y="4" width="56" height="56" rx="2" fill="#f7df1e"/><text x="55" y="52" fill="#161511" font-family="Arial, sans-serif" font-size="31" font-weight="800" text-anchor="end">JS</text></g>
-          <text x="68.5" y="82" fill="#f9eef0" font-family="Inter, -apple-system, Segoe UI, Arial, sans-serif" font-size="16.5" font-weight="700" text-anchor="middle">JavaScript</text>
+          <g transform="translate(60.5 13) scale(0.71875)"><rect x="4" y="4" width="56" height="56" rx="2" fill="#f7df1e"/><text x="55" y="52" fill="#161511" font-family="Arial, sans-serif" font-size="31" font-weight="800" text-anchor="end">JS</text></g>
+          <text x="83.5" y="82" fill="#f9eef0" font-family="Inter, -apple-system, Segoe UI, Arial, sans-serif" font-size="16.5" font-weight="700" text-anchor="middle">JavaScript</text>
         </g>
       </g>
-<g transform="translate(486.5 70)">
-        <g class="lift" style="animation-delay:-6.691s" >
-          <rect x="0" y="0" rx="13" width="137" height="102" fill="url(#surface)" stroke="#613636" stroke-opacity=".34"/>
-          <g class="lit" style="animation-delay:-6.691s" >
-            <rect x=".8" y=".8" rx="12" width="135.4" height="100.4" fill="#a381ff" fill-opacity=".07" stroke="#a381ff" stroke-opacity=".83" stroke-width="1.6"/>
-            <rect x="54.5" y=".3" rx="1.5" width="28" height="2.6" fill="#a381ff" />
+<g transform="translate(576.5 70)">
+        <g class="lift" style="animation-delay:-6.44s" >
+          <rect x="0" y="0" rx="13" width="167" height="102" fill="url(#surface)" stroke="#613636" stroke-opacity=".34"/>
+          <g class="lit" style="animation-delay:-6.44s" >
+            <rect x=".8" y=".8" rx="12" width="165.4" height="100.4" fill="#a381ff" fill-opacity=".07" stroke="#a381ff" stroke-opacity=".83" stroke-width="1.6"/>
+            <rect x="69.5" y=".3" rx="1.5" width="28" height="2.6" fill="#a381ff" />
           </g>
-          <g transform="translate(45.5 13) scale(0.71875)"><path d="M6 3H58L53.5 54 32 61 10.5 54Z" fill="#6635af"/><path d="M32 7H53L49 50 32 55Z" fill="#8c52da"/><path d="M15 14H49L46 46 32 50 18 46 17 36H24L24.6 41 32 43 39.5 41 40.3 33H23L22.5 26.5H41L41.5 21H16Z" fill="#fff"/></g>
-          <text x="68.5" y="82" fill="#f9eef0" font-family="Inter, -apple-system, Segoe UI, Arial, sans-serif" font-size="16.5" font-weight="700" text-anchor="middle">CSS</text>
+          <g transform="translate(60.5 13) scale(0.71875)"><path d="M6 3H58L53.5 54 32 61 10.5 54Z" fill="#6635af"/><path d="M32 7H53L49 50 32 55Z" fill="#8c52da"/><path d="M15 14H49L46 46 32 50 18 46 17 36H24L24.6 41 32 43 39.5 41 40.3 33H23L22.5 26.5H41L41.5 21H16Z" fill="#fff"/></g>
+          <text x="83.5" y="82" fill="#f9eef0" font-family="Inter, -apple-system, Segoe UI, Arial, sans-serif" font-size="16.5" font-weight="700" text-anchor="middle">CSS</text>
         </g>
       </g>
-<g transform="translate(636.5 70)">
-        <g class="lift" style="animation-delay:-5.855s" >
-          <rect x="0" y="0" rx="13" width="137" height="102" fill="url(#surface)" stroke="#613636" stroke-opacity=".34"/>
-          <g class="lit" style="animation-delay:-5.855s" >
-            <rect x=".8" y=".8" rx="12" width="135.4" height="100.4" fill="#c998ff" fill-opacity=".07" stroke="#c998ff" stroke-opacity=".83" stroke-width="1.6"/>
-            <rect x="54.5" y=".3" rx="1.5" width="28" height="2.6" fill="#c998ff" />
+<g transform="translate(756.5 70)">
+        <g class="lift" style="animation-delay:-5.52s" >
+          <rect x="0" y="0" rx="13" width="167" height="102" fill="url(#surface)" stroke="#613636" stroke-opacity=".34"/>
+          <g class="lit" style="animation-delay:-5.52s" >
+            <rect x=".8" y=".8" rx="12" width="165.4" height="100.4" fill="#c998ff" fill-opacity=".07" stroke="#c998ff" stroke-opacity=".83" stroke-width="1.6"/>
+            <rect x="69.5" y=".3" rx="1.5" width="28" height="2.6" fill="#c998ff" />
           </g>
-          <g transform="translate(45.5 13) scale(0.71875)"><rect x="4" y="4" width="56" height="56" rx="11" fill="url(#vb)"/><text x="32" y="41" fill="#fff" font-family="Inter, -apple-system, Segoe UI, Arial, sans-serif" font-size="25" font-weight="800" text-anchor="middle">VB</text></g>
-          <text x="68.5" y="82" fill="#f9eef0" font-family="Inter, -apple-system, Segoe UI, Arial, sans-serif" font-size="16.5" font-weight="700" text-anchor="middle">Visual Basic</text>
+          <g transform="translate(60.5 13) scale(0.71875)"><rect x="4" y="4" width="56" height="56" rx="11" fill="url(#vb)"/><text x="32" y="41" fill="#fff" font-family="Inter, -apple-system, Segoe UI, Arial, sans-serif" font-size="25" font-weight="800" text-anchor="middle">VB</text></g>
+          <text x="83.5" y="82" fill="#f9eef0" font-family="Inter, -apple-system, Segoe UI, Arial, sans-serif" font-size="16.5" font-weight="700" text-anchor="middle">Visual Basic</text>
         </g>
       </g>
-<g transform="translate(786.5 70)">
-        <g class="lift" style="animation-delay:-5.018s" >
-          <rect x="0" y="0" rx="13" width="137" height="102" fill="url(#surface)" stroke="#613636" stroke-opacity=".34"/>
-          <g class="lit" style="animation-delay:-5.018s" >
-            <rect x=".8" y=".8" rx="12" width="135.4" height="100.4" fill="#efa343" fill-opacity=".07" stroke="#efa343" stroke-opacity=".83" stroke-width="1.6"/>
-            <rect x="54.5" y=".3" rx="1.5" width="28" height="2.6" fill="#efa343" />
+<g transform="translate(36.5 185)">
+        <g class="lift" style="animation-delay:-4.6s" >
+          <rect x="0" y="0" rx="13" width="167" height="102" fill="url(#surface)" stroke="#613636" stroke-opacity=".34"/>
+          <g class="lit" style="animation-delay:-4.6s" >
+            <rect x=".8" y=".8" rx="12" width="165.4" height="100.4" fill="#efa343" fill-opacity=".07" stroke="#efa343" stroke-opacity=".83" stroke-width="1.6"/>
+            <rect x="69.5" y=".3" rx="1.5" width="28" height="2.6" fill="#efa343" />
           </g>
-          <g transform="translate(45.5 13) scale(0.71875)"><path d="M36 2C45 13 16 16 31 28M46 12C25 22 41 24 35 31" fill="none" stroke="#f28539" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 30C-1 36 45 38 47 31M19 37C13 42 38 44 43 39M23 45C20 49 37 50 40 46M49 32C60 27 61 39 49 41M12 45C-5 53 42 58 52 48M17 56C28 60 51 58 55 53" fill="none" stroke="#78bceb" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
-          <text x="68.5" y="82" fill="#f9eef0" font-family="Inter, -apple-system, Segoe UI, Arial, sans-serif" font-size="16.5" font-weight="700" text-anchor="middle">Java</text>
+          <g transform="translate(60.5 13) scale(0.71875)"><path d="M36 2C45 13 16 16 31 28M46 12C25 22 41 24 35 31" fill="none" stroke="#f28539" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 30C-1 36 45 38 47 31M19 37C13 42 38 44 43 39M23 45C20 49 37 50 40 46M49 32C60 27 61 39 49 41M12 45C-5 53 42 58 52 48M17 56C28 60 51 58 55 53" fill="none" stroke="#78bceb" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+          <text x="83.5" y="82" fill="#f9eef0" font-family="Inter, -apple-system, Segoe UI, Arial, sans-serif" font-size="16.5" font-weight="700" text-anchor="middle">Java</text>
         </g>
       </g>
-<g transform="translate(111.5 185)">
-        <g class="lift" style="animation-delay:-4.182s" >
-          <rect x="0" y="0" rx="13" width="137" height="102" fill="url(#surface)" stroke="#613636" stroke-opacity=".34"/>
-          <g class="lit" style="animation-delay:-4.182s" >
-            <rect x=".8" y=".8" rx="12" width="135.4" height="100.4" fill="#fa659e" fill-opacity=".07" stroke="#fa659e" stroke-opacity=".83" stroke-width="1.6"/>
-            <rect x="54.5" y=".3" rx="1.5" width="28" height="2.6" fill="#fa659e" />
+<g transform="translate(216.5 185)">
+        <g class="lift" style="animation-delay:-3.68s" >
+          <rect x="0" y="0" rx="13" width="167" height="102" fill="url(#surface)" stroke="#613636" stroke-opacity=".34"/>
+          <g class="lit" style="animation-delay:-3.68s" >
+            <rect x=".8" y=".8" rx="12" width="165.4" height="100.4" fill="#fa659e" fill-opacity=".07" stroke="#fa659e" stroke-opacity=".83" stroke-width="1.6"/>
+            <rect x="69.5" y=".3" rx="1.5" width="28" height="2.6" fill="#fa659e" />
           </g>
-          <g transform="translate(45.5 13) scale(0.71875)"><path d="M32 2 58 17V47L32 62 6 47V17Z" fill="#fa659e"/><path d="M6 47 32 32 58 47 32 62Z" fill="#d53a79"/><path d="M58 17 32 32 58 47Z" fill="#8a2857"/><path d="M39 22A13.5 13.5 0 1 0 39 42" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M38 32H45M41.5 28.5V35.5M48.5 32H55.5M52 28.5V35.5" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></g>
-          <text x="68.5" y="82" fill="#f9eef0" font-family="Inter, -apple-system, Segoe UI, Arial, sans-serif" font-size="16.5" font-weight="700" text-anchor="middle">C++</text>
+          <g transform="translate(60.5 13) scale(0.71875)"><path d="M32 2 58 17V47L32 62 6 47V17Z" fill="#fa659e"/><path d="M6 47 32 32 58 47 32 62Z" fill="#d53a79"/><path d="M58 17 32 32 58 47Z" fill="#8a2857"/><path d="M39 22A13.5 13.5 0 1 0 39 42" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M38 32H45M41.5 28.5V35.5M48.5 32H55.5M52 28.5V35.5" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></g>
+          <text x="83.5" y="82" fill="#f9eef0" font-family="Inter, -apple-system, Segoe UI, Arial, sans-serif" font-size="16.5" font-weight="700" text-anchor="middle">C++</text>
         </g>
       </g>
+<<<<<<< Updated upstream
 
 <g transform="translate(411.5 185)">
         <g class="lift" style="animation-delay:-2.509s" >
@@ -100,31 +101,39 @@
           <g class="lit" style="animation-delay:-2.509s" >
             <rect x=".8" y=".8" rx="12" width="135.4" height="100.4" fill="#9fa8ee" fill-opacity=".07" stroke="#9fa8ee" stroke-opacity=".83" stroke-width="1.6"/>
             <rect x="54.5" y=".3" rx="1.5" width="28" height="2.6" fill="#9fa8ee" />
+=======
+<g transform="translate(396.5 185)">
+        <g class="lift" style="animation-delay:-2.76s" >
+          <rect x="0" y="0" rx="13" width="167" height="102" fill="url(#surface)" stroke="#613636" stroke-opacity=".34"/>
+          <g class="lit" style="animation-delay:-2.76s" >
+            <rect x=".8" y=".8" rx="12" width="165.4" height="100.4" fill="#9fa8ee" fill-opacity=".07" stroke="#9fa8ee" stroke-opacity=".83" stroke-width="1.6"/>
+            <rect x="69.5" y=".3" rx="1.5" width="28" height="2.6" fill="#9fa8ee" />
           </g>
-          <g transform="translate(45.5 13) scale(0.71875)"><ellipse cx="32" cy="32" rx="31" ry="17" fill="#929ed1"/><ellipse cx="32" cy="32" rx="28.5" ry="14.5" fill="none" stroke="#454764" stroke-width="1.5"/><g transform="translate(6) skewX(-10)"><text x="32" y="38" fill="#151528" font-family="Arial, sans-serif" font-size="22" font-weight="800" text-anchor="middle">php</text></g></g>
-          <text x="68.5" y="82" fill="#f9eef0" font-family="Inter, -apple-system, Segoe UI, Arial, sans-serif" font-size="16.5" font-weight="700" text-anchor="middle">PHP</text>
+          <g transform="translate(60.5 13) scale(0.71875)"><ellipse cx="32" cy="32" rx="31" ry="17" fill="#929ed1"/><ellipse cx="32" cy="32" rx="28.5" ry="14.5" fill="none" stroke="#454764" stroke-width="1.5"/><g transform="translate(6) skewX(-10)"><text x="32" y="38" fill="#151528" font-family="Arial, sans-serif" font-size="22" font-weight="800" text-anchor="middle">php</text></g></g>
+          <text x="83.5" y="82" fill="#f9eef0" font-family="Inter, -apple-system, Segoe UI, Arial, sans-serif" font-size="16.5" font-weight="700" text-anchor="middle">PHP</text>
         </g>
       </g>
-<g transform="translate(561.5 185)">
-        <g class="lift" style="animation-delay:-1.673s" >
-          <rect x="0" y="0" rx="13" width="137" height="102" fill="url(#surface)" stroke="#613636" stroke-opacity=".34"/>
-          <g class="lit" style="animation-delay:-1.673s" >
-            <rect x=".8" y=".8" rx="12" width="135.4" height="100.4" fill="#fd9348" fill-opacity=".07" stroke="#fd9348" stroke-opacity=".83" stroke-width="1.6"/>
-            <rect x="54.5" y=".3" rx="1.5" width="28" height="2.6" fill="#fd9348" />
+<g transform="translate(576.5 185)">
+        <g class="lift" style="animation-delay:-1.84s" >
+          <rect x="0" y="0" rx="13" width="167" height="102" fill="url(#surface)" stroke="#613636" stroke-opacity=".34"/>
+          <g class="lit" style="animation-delay:-1.84s" >
+            <rect x=".8" y=".8" rx="12" width="165.4" height="100.4" fill="#fd9348" fill-opacity=".07" stroke="#fd9348" stroke-opacity=".83" stroke-width="1.6"/>
+            <rect x="69.5" y=".3" rx="1.5" width="28" height="2.6" fill="#fd9348" />
+>>>>>>> Stashed changes
           </g>
-          <g transform="translate(45.5 13) scale(0.71875)"><path d="M8 24C14 1 50 1 56 24Q32 6 8 24ZM8 40Q32 58 56 40C50 63 14 63 8 40Z" fill="#ff8a35"/><circle cx="48" cy="5" r="4.5" fill="#acb7c3"/><circle cx="9" cy="13" r="3.1" fill="#67778a"/><circle cx="14" cy="57" r="5" fill="#b9c3cf"/></g>
-          <text x="68.5" y="82" fill="#f9eef0" font-family="Inter, -apple-system, Segoe UI, Arial, sans-serif" font-size="16.5" font-weight="700" text-anchor="middle">Jupyter</text>
+          <g transform="translate(60.5 13) scale(0.71875)"><path d="M8 24C14 1 50 1 56 24Q32 6 8 24ZM8 40Q32 58 56 40C50 63 14 63 8 40Z" fill="#ff8a35"/><circle cx="48" cy="5" r="4.5" fill="#acb7c3"/><circle cx="9" cy="13" r="3.1" fill="#67778a"/><circle cx="14" cy="57" r="5" fill="#b9c3cf"/></g>
+          <text x="83.5" y="82" fill="#f9eef0" font-family="Inter, -apple-system, Segoe UI, Arial, sans-serif" font-size="16.5" font-weight="700" text-anchor="middle">Jupyter</text>
         </g>
       </g>
-<g transform="translate(711.5 185)">
-        <g class="lift" style="animation-delay:-0.836s" >
-          <rect x="0" y="0" rx="13" width="137" height="102" fill="url(#surface)" stroke="#613636" stroke-opacity=".34"/>
-          <g class="lit" style="animation-delay:-0.836s" >
-            <rect x=".8" y=".8" rx="12" width="135.4" height="100.4" fill="#5eaaff" fill-opacity=".07" stroke="#5eaaff" stroke-opacity=".83" stroke-width="1.6"/>
-            <rect x="54.5" y=".3" rx="1.5" width="28" height="2.6" fill="#5eaaff" />
+<g transform="translate(756.5 185)">
+        <g class="lift" style="animation-delay:-0.92s" >
+          <rect x="0" y="0" rx="13" width="167" height="102" fill="url(#surface)" stroke="#613636" stroke-opacity=".34"/>
+          <g class="lit" style="animation-delay:-0.92s" >
+            <rect x=".8" y=".8" rx="12" width="165.4" height="100.4" fill="#5eaaff" fill-opacity=".07" stroke="#5eaaff" stroke-opacity=".83" stroke-width="1.6"/>
+            <rect x="69.5" y=".3" rx="1.5" width="28" height="2.6" fill="#5eaaff" />
           </g>
-          <g transform="translate(45.5 13) scale(0.71875)"><rect x="4" y="4" width="56" height="56" rx="4" fill="#3178c6"/><text x="55" y="52" fill="#fff" font-family="Arial, sans-serif" font-size="30" font-weight="800" text-anchor="end">TS</text></g>
-          <text x="68.5" y="82" fill="#f9eef0" font-family="Inter, -apple-system, Segoe UI, Arial, sans-serif" font-size="16.5" font-weight="700" text-anchor="middle">TypeScript</text>
+          <g transform="translate(60.5 13) scale(0.71875)"><rect x="4" y="4" width="56" height="56" rx="4" fill="#3178c6"/><text x="55" y="52" fill="#fff" font-family="Arial, sans-serif" font-size="30" font-weight="800" text-anchor="end">TS</text></g>
+          <text x="83.5" y="82" fill="#f9eef0" font-family="Inter, -apple-system, Segoe UI, Arial, sans-serif" font-size="16.5" font-weight="700" text-anchor="middle">TypeScript</text>
         </g>
       </g>
 
