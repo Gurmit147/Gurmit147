@@ -111,14 +111,5 @@ I like starting with a problem I can see first-hand. For **StudySphere**, that m
 | Dean's List | Universiti Utara Malaysia, multiple semesters |
 | Innovation jury | Kuala Lumpur International Invention & Innovation Symposium 2026 |
 
-### Google Developer badges
-
-| Badge | Date earned |
-| --- | --- |
-| Chrome DevTools User | 23 May 2026 |
-| Google Developer Group on Campus Member | 29 Oct 2025 |
-| Google I/O '23 Attendee | 16 Mar 2023 |
-| Google Developer Program Member | 21 Jan 2023 |
-| Android Studio User | 21 Jan 2023 |
 
 </details>
