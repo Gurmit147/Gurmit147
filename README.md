@@ -41,6 +41,16 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/Gurmit147">
+    <img
+      width="70%"
+      src="https://github-readme-streak-stats.herokuapp.com/?user=Gurmit147&theme=black-ice&hide_border=false&border_radius=22&background=135,172D48,0D1117,101923,103832&border=365C86&stroke=304763&ring=58AEFF&fire=4FE1F4&currStreakNum=F0F6FF&sideNums=76BAFF&currStreakLabel=4FE1F4&sideLabels=BDCDE0&dates=91AECB&timezone=Asia%2FKuala_Lumpur"
+      alt="Gurmit Singh's GitHub Streak"
+    />
+  </a>
+</p>
+
+<p align="center">
   <a href="https://github.com/Gurmit147?tab=repositories"><picture>
     <source media="(max-width: 650px)" srcset="./assets/mobile/signal.svg" />
     <img src="./assets/signal.svg" width="100%" alt="Profile Signal · Stars, contributions in the past year, public repositories and followers">
