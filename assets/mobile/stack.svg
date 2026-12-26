@@ -1,11 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="480" height="406" viewBox="0 0 480 406" role="img">
-  <title>My stack · 11 technologies</title>
-  <desc>Python, HTML, JavaScript, CSS, Visual Basic, Java, C++, Kotlin, PHP, Jupyter, TypeScript</desc>
+  <title>My stack · 10 technologies</title>
+  <desc>Python, HTML, JavaScript, CSS, Visual Basic, Java, C++, PHP, Jupyter, TypeScript</desc>
   <defs>
     <linearGradient id="surface" x2=".35" y2="1"><stop stop-color="#271719"/><stop offset="1" stop-color="#190f13"/></linearGradient>
     <linearGradient id="frame" x2=".98" y2=".32"><stop stop-color="#1a0e12"/><stop offset=".49" stop-color="#0e090e"/><stop offset="1" stop-color="#150b11"/></linearGradient>
     <linearGradient id="vb" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#c38aff"/><stop offset="1" stop-color="#8146ab"/></linearGradient>
-    <linearGradient id="kotlin" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#8764f7"/><stop offset=".48" stop-color="#b877ff"/><stop offset="1" stop-color="#ff829e"/></linearGradient>
   </defs>
   <style>
     .lift{animation:bob 9.2s linear infinite}
@@ -16,8 +15,8 @@
   </style>
   <rect x="1" y="1" width="478" height="404" rx="22" fill="url(#frame)" stroke="#5b3138" stroke-width="1.25"/>
   <rect x="24" y="28" width="7" height="7" rx="1.2" fill="#fd6064"/>
-  <text x="42" y="39" fill="#fff1ee" font-family="Inter, -apple-system, Segoe UI, Arial, sans-serif" font-size="21" font-weight="760" text-anchor="start">stack</text><text x="123" y="38" fill="#d7bbc2" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="14.5" font-weight="500" text-anchor="start">ls ~/stack | wc -l</text><text x="294" y="38" fill="#ff9393" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="16" font-weight="700" text-anchor="start">11</text>
-  <g transform="translate(20.5 62)">
+  <text x="42" y="39" fill="#fff1ee" font-family="Inter, -apple-system, Segoe UI, Arial, sans-serif" font-size="21" font-weight="760" text-anchor="start">stack</text><text x="123" y="38" fill="#d7bbc2" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="14.5" font-weight="500" text-anchor="start">ls ~/stack | wc -l</text><text x="294" y="38" fill="#ff9393" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="16" font-weight="700" text-anchor="start">10</text>
+  <g transform="translate(76.5 62)">
         <g class="lift" style="animation-delay:-9.2s" >
           <rect x="0" y="0" rx="13" width="103" height="101" fill="url(#surface)" stroke="#613636" stroke-opacity=".34"/>
           <g class="lit" style="animation-delay:-9.2s" >
@@ -28,10 +27,10 @@
           <text x="51.5" y="82" fill="#f9eef0" font-family="Inter, -apple-system, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle">Python</text>
         </g>
       </g>
-<g transform="translate(132.5 62)">
-        <g class="lift" style="animation-delay:-8.364s" >
+<g transform="translate(188.5 62)">
+        <g class="lift" style="animation-delay:-8.28s" >
           <rect x="0" y="0" rx="13" width="103" height="101" fill="url(#surface)" stroke="#613636" stroke-opacity=".34"/>
-          <g class="lit" style="animation-delay:-8.364s" >
+          <g class="lit" style="animation-delay:-8.28s" >
             <rect x=".8" y=".8" rx="12" width="101.4" height="99.4" fill="#ff7343" fill-opacity=".07" stroke="#ff7343" stroke-opacity=".83" stroke-width="1.6"/>
             <rect x="37.5" y=".3" rx="1.5" width="28" height="2.6" fill="#ff7343" />
           </g>
@@ -39,10 +38,10 @@
           <text x="51.5" y="82" fill="#f9eef0" font-family="Inter, -apple-system, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle">HTML</text>
         </g>
       </g>
-<g transform="translate(244.5 62)">
-        <g class="lift" style="animation-delay:-7.527s" >
+<g transform="translate(300.5 62)">
+        <g class="lift" style="animation-delay:-7.36s" >
           <rect x="0" y="0" rx="13" width="103" height="101" fill="url(#surface)" stroke="#613636" stroke-opacity=".34"/>
-          <g class="lit" style="animation-delay:-7.527s" >
+          <g class="lit" style="animation-delay:-7.36s" >
             <rect x=".8" y=".8" rx="12" width="101.4" height="99.4" fill="#f7df1e" fill-opacity=".07" stroke="#f7df1e" stroke-opacity=".83" stroke-width="1.6"/>
             <rect x="37.5" y=".3" rx="1.5" width="28" height="2.6" fill="#f7df1e" />
           </g>
@@ -50,10 +49,10 @@
           <text x="51.5" y="82" fill="#f9eef0" font-family="Inter, -apple-system, Segoe UI, Arial, sans-serif" font-size="13.4" font-weight="700" text-anchor="middle">JavaScript</text>
         </g>
       </g>
-<g transform="translate(356.5 62)">
-        <g class="lift" style="animation-delay:-6.691s" >
+<g transform="translate(20.5 172)">
+        <g class="lift" style="animation-delay:-6.44s" >
           <rect x="0" y="0" rx="13" width="103" height="101" fill="url(#surface)" stroke="#613636" stroke-opacity=".34"/>
-          <g class="lit" style="animation-delay:-6.691s" >
+          <g class="lit" style="animation-delay:-6.44s" >
             <rect x=".8" y=".8" rx="12" width="101.4" height="99.4" fill="#a381ff" fill-opacity=".07" stroke="#a381ff" stroke-opacity=".83" stroke-width="1.6"/>
             <rect x="37.5" y=".3" rx="1.5" width="28" height="2.6" fill="#a381ff" />
           </g>
@@ -61,10 +60,10 @@
           <text x="51.5" y="82" fill="#f9eef0" font-family="Inter, -apple-system, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle">CSS</text>
         </g>
       </g>
-<g transform="translate(20.5 172)">
-        <g class="lift" style="animation-delay:-5.855s" >
+<g transform="translate(132.5 172)">
+        <g class="lift" style="animation-delay:-5.52s" >
           <rect x="0" y="0" rx="13" width="103" height="101" fill="url(#surface)" stroke="#613636" stroke-opacity=".34"/>
-          <g class="lit" style="animation-delay:-5.855s" >
+          <g class="lit" style="animation-delay:-5.52s" >
             <rect x=".8" y=".8" rx="12" width="101.4" height="99.4" fill="#c998ff" fill-opacity=".07" stroke="#c998ff" stroke-opacity=".83" stroke-width="1.6"/>
             <rect x="37.5" y=".3" rx="1.5" width="28" height="2.6" fill="#c998ff" />
           </g>
@@ -72,10 +71,10 @@
           <text x="51.5" y="82" fill="#f9eef0" font-family="Inter, -apple-system, Segoe UI, Arial, sans-serif" font-size="13.4" font-weight="700" text-anchor="middle">Visual Basic</text>
         </g>
       </g>
-<g transform="translate(132.5 172)">
-        <g class="lift" style="animation-delay:-5.018s" >
+<g transform="translate(244.5 172)">
+        <g class="lift" style="animation-delay:-4.6s" >
           <rect x="0" y="0" rx="13" width="103" height="101" fill="url(#surface)" stroke="#613636" stroke-opacity=".34"/>
-          <g class="lit" style="animation-delay:-5.018s" >
+          <g class="lit" style="animation-delay:-4.6s" >
             <rect x=".8" y=".8" rx="12" width="101.4" height="99.4" fill="#efa343" fill-opacity=".07" stroke="#efa343" stroke-opacity=".83" stroke-width="1.6"/>
             <rect x="37.5" y=".3" rx="1.5" width="28" height="2.6" fill="#efa343" />
           </g>
@@ -83,10 +82,10 @@
           <text x="51.5" y="82" fill="#f9eef0" font-family="Inter, -apple-system, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle">Java</text>
         </g>
       </g>
-<g transform="translate(244.5 172)">
-        <g class="lift" style="animation-delay:-4.182s" >
+<g transform="translate(356.5 172)">
+        <g class="lift" style="animation-delay:-3.68s" >
           <rect x="0" y="0" rx="13" width="103" height="101" fill="url(#surface)" stroke="#613636" stroke-opacity=".34"/>
-          <g class="lit" style="animation-delay:-4.182s" >
+          <g class="lit" style="animation-delay:-3.68s" >
             <rect x=".8" y=".8" rx="12" width="101.4" height="99.4" fill="#fa659e" fill-opacity=".07" stroke="#fa659e" stroke-opacity=".83" stroke-width="1.6"/>
             <rect x="37.5" y=".3" rx="1.5" width="28" height="2.6" fill="#fa659e" />
           </g>
@@ -94,21 +93,10 @@
           <text x="51.5" y="82" fill="#f9eef0" font-family="Inter, -apple-system, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle">C++</text>
         </g>
       </g>
-<g transform="translate(356.5 172)">
-        <g class="lift" style="animation-delay:-3.345s" >
-          <rect x="0" y="0" rx="13" width="103" height="101" fill="url(#surface)" stroke="#613636" stroke-opacity=".34"/>
-          <g class="lit" style="animation-delay:-3.345s" >
-            <rect x=".8" y=".8" rx="12" width="101.4" height="99.4" fill="#b38aff" fill-opacity=".07" stroke="#b38aff" stroke-opacity=".83" stroke-width="1.6"/>
-            <rect x="37.5" y=".3" rx="1.5" width="28" height="2.6" fill="#b38aff" />
-          </g>
-          <g transform="translate(30 13) scale(0.671875)"><path d="M5 5H59L31.5 32 59 59H5Z" fill="url(#kotlin)"/></g>
-          <text x="51.5" y="82" fill="#f9eef0" font-family="Inter, -apple-system, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle">Kotlin</text>
-        </g>
-      </g>
 <g transform="translate(76.5 282)">
-        <g class="lift" style="animation-delay:-2.509s" >
+        <g class="lift" style="animation-delay:-2.76s" >
           <rect x="0" y="0" rx="13" width="103" height="101" fill="url(#surface)" stroke="#613636" stroke-opacity=".34"/>
-          <g class="lit" style="animation-delay:-2.509s" >
+          <g class="lit" style="animation-delay:-2.76s" >
             <rect x=".8" y=".8" rx="12" width="101.4" height="99.4" fill="#9fa8ee" fill-opacity=".07" stroke="#9fa8ee" stroke-opacity=".83" stroke-width="1.6"/>
             <rect x="37.5" y=".3" rx="1.5" width="28" height="2.6" fill="#9fa8ee" />
           </g>
@@ -117,9 +105,9 @@
         </g>
       </g>
 <g transform="translate(188.5 282)">
-        <g class="lift" style="animation-delay:-1.673s" >
+        <g class="lift" style="animation-delay:-1.84s" >
           <rect x="0" y="0" rx="13" width="103" height="101" fill="url(#surface)" stroke="#613636" stroke-opacity=".34"/>
-          <g class="lit" style="animation-delay:-1.673s" >
+          <g class="lit" style="animation-delay:-1.84s" >
             <rect x=".8" y=".8" rx="12" width="101.4" height="99.4" fill="#fd9348" fill-opacity=".07" stroke="#fd9348" stroke-opacity=".83" stroke-width="1.6"/>
             <rect x="37.5" y=".3" rx="1.5" width="28" height="2.6" fill="#fd9348" />
           </g>
@@ -128,9 +116,9 @@
         </g>
       </g>
 <g transform="translate(300.5 282)">
-        <g class="lift" style="animation-delay:-0.836s" >
+        <g class="lift" style="animation-delay:-0.92s" >
           <rect x="0" y="0" rx="13" width="103" height="101" fill="url(#surface)" stroke="#613636" stroke-opacity=".34"/>
-          <g class="lit" style="animation-delay:-0.836s" >
+          <g class="lit" style="animation-delay:-0.92s" >
             <rect x=".8" y=".8" rx="12" width="101.4" height="99.4" fill="#5eaaff" fill-opacity=".07" stroke="#5eaaff" stroke-opacity=".83" stroke-width="1.6"/>
             <rect x="37.5" y=".3" rx="1.5" width="28" height="2.6" fill="#5eaaff" />
           </g>

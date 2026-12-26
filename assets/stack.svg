@@ -93,15 +93,6 @@
           <text x="83.5" y="82" fill="#f9eef0" font-family="Inter, -apple-system, Segoe UI, Arial, sans-serif" font-size="16.5" font-weight="700" text-anchor="middle">C++</text>
         </g>
       </g>
-<<<<<<< Updated upstream
-
-<g transform="translate(411.5 185)">
-        <g class="lift" style="animation-delay:-2.509s" >
-          <rect x="0" y="0" rx="13" width="137" height="102" fill="url(#surface)" stroke="#613636" stroke-opacity=".34"/>
-          <g class="lit" style="animation-delay:-2.509s" >
-            <rect x=".8" y=".8" rx="12" width="135.4" height="100.4" fill="#9fa8ee" fill-opacity=".07" stroke="#9fa8ee" stroke-opacity=".83" stroke-width="1.6"/>
-            <rect x="54.5" y=".3" rx="1.5" width="28" height="2.6" fill="#9fa8ee" />
-=======
 <g transform="translate(396.5 185)">
         <g class="lift" style="animation-delay:-2.76s" >
           <rect x="0" y="0" rx="13" width="167" height="102" fill="url(#surface)" stroke="#613636" stroke-opacity=".34"/>
@@ -119,7 +110,6 @@
           <g class="lit" style="animation-delay:-1.84s" >
             <rect x=".8" y=".8" rx="12" width="165.4" height="100.4" fill="#fd9348" fill-opacity=".07" stroke="#fd9348" stroke-opacity=".83" stroke-width="1.6"/>
             <rect x="69.5" y=".3" rx="1.5" width="28" height="2.6" fill="#fd9348" />
->>>>>>> Stashed changes
           </g>
           <g transform="translate(60.5 13) scale(0.71875)"><path d="M8 24C14 1 50 1 56 24Q32 6 8 24ZM8 40Q32 58 56 40C50 63 14 63 8 40Z" fill="#ff8a35"/><circle cx="48" cy="5" r="4.5" fill="#acb7c3"/><circle cx="9" cy="13" r="3.1" fill="#67778a"/><circle cx="14" cy="57" r="5" fill="#b9c3cf"/></g>
           <text x="83.5" y="82" fill="#f9eef0" font-family="Inter, -apple-system, Segoe UI, Arial, sans-serif" font-size="16.5" font-weight="700" text-anchor="middle">Jupyter</text>
