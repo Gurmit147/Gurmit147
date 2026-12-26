@@ -1,4 +1,4 @@
-<!-- Images are stored in this repository. Keep the two links in each project row adjacent. -->
+<!-- GitHub Actions refreshes the local stats cards. The streak image is fetched independently. -->
 <p align="center">
   <a href="https://github.com/Gurmit147"><picture>
     <source media="(max-width: 650px)" srcset="./assets/mobile/profile.svg" />
@@ -9,7 +9,7 @@
 <p align="center">
   <picture>
     <source media="(max-width: 650px)" srcset="./assets/mobile/stack.svg" />
-    <img src="./assets/stack.svg" width="100%" alt="My stack · Python, HTML, JavaScript, CSS, Visual Basic, Java, C++, Kotlin, PHP, Jupyter and TypeScript">
+    <img src="./assets/stack.svg" width="100%" alt="My stack · Python, HTML, JavaScript, CSS, Visual Basic, Java, C++, PHP, Jupyter and TypeScript">
   </picture>
 </p>
 <!--
@@ -31,30 +31,26 @@
   </picture></a>
 </p>
 
-## The city I built this year
+## My contribution city
 
 <p align="center">
   <a href="https://github.com/Gurmit147?tab=overview#year-list-container"><picture>
     <source media="(max-width: 650px)" srcset="./assets/mobile/city.svg" />
-    <img src="./assets/city.svg" width="100%" alt="My last year of GitHub contributions as a city. Each active day has one tower. Taller towers show more contributions.">
+    <img src="./assets/city.svg" width="100%" alt="My last year of GitHub contributions as a city, with my all-time total below. Each active day has one tower. Taller towers show more contributions.">
   </picture></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Gurmit147">
-    <img
-      width="70%"
-      src="https://github-readme-streak-stats.herokuapp.com/?user=Gurmit147&theme=black-ice&hide_border=false&border_radius=22&background=135,172D48,0D1117,101923,103832&border=365C86&stroke=304763&ring=58AEFF&fire=4FE1F4&currStreakNum=F0F6FF&sideNums=76BAFF&currStreakLabel=4FE1F4&sideLabels=BDCDE0&dates=91AECB&timezone=Asia%2FKuala_Lumpur"
-      alt="Gurmit Singh's GitHub Streak"
-    />
-  </a>
 </p>
 
 <p align="center">
   <a href="https://github.com/Gurmit147?tab=repositories"><picture>
     <source media="(max-width: 650px)" srcset="./assets/mobile/signal.svg" />
-    <img src="./assets/signal.svg" width="100%" alt="Profile Signal · Stars, contributions in the past year, public repositories and followers">
+    <img src="./assets/signal.svg" width="100%" alt="Profile Signal · Stars, all-time contributions, public repositories and followers">
   </picture></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Gurmit147?tab=overview#year-list-container">
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=Gurmit147&amp;theme=black-ice&amp;hide_border=true&amp;background=0D1117" width="65%" alt="Gurmit147 on GitHub · All-time contributions, current streak and longest streak">
+  </a>
 </p>
 
 <p align="center">
@@ -112,7 +108,7 @@ I like starting with a problem I can see first-hand. For **StudySphere**, that m
 
 | Area | Languages and tools |
 | --- | --- |
-| Languages | Python, Java, Visual Basic, C++, C#, Kotlin, JavaScript, TypeScript, PHP, HTML, CSS |
+| Languages | Python, Java, Visual Basic, C++, C#, JavaScript, TypeScript, PHP, HTML, CSS |
 | Web and mobile | React, Flutter, Django, Flask, Laravel, Node.js, Express, .NET, Tailwind CSS, Bootstrap |
 | Machine learning | TensorFlow, Keras, PyTorch, OpenCV, scikit-learn, NumPy, pandas |
 | Data | MySQL, MongoDB, Firebase, MariaDB, SQL Server |
