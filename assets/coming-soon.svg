@@ -1,25 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="220" viewBox="0 0 480 220" role="img" aria-labelledby="title">
-  <title id="title">Coming Soon</title>
-  <defs>
-    <linearGradient id="rim" x2="1" y2="1">
-      <stop stop-color="#598ac4"/><stop offset=".5" stop-color="#304758"/>
-      <stop offset=".85" stop-color="#8063af"/><stop offset="1" stop-color="#4696b5"/>
-    </linearGradient>
-    <radialGradient id="blue" cx=".18" cy=".07" r=".46">
-      <stop stop-color="#448cff" stop-opacity=".51"/><stop offset="1" stop-color="#448cff" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="teal" cx=".8" cy=".21" r=".46">
-      <stop stop-color="#2abe88" stop-opacity=".26"/><stop offset="1" stop-color="#22b98b" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="purple" cx=".68" cy="1" r=".5">
-      <stop stop-color="#ac64ff" stop-opacity=".46"/><stop offset="1" stop-color="#ac64ff" stop-opacity="0"/>
-    </radialGradient>
-    <rect id="panel" x="1" y="1" width="478" height="218" rx="22"/>
-  </defs>
-  <use href="#panel" fill="#101621"/>
-  <use href="#panel" fill="url(#blue)"/>
-  <use href="#panel" fill="url(#teal)"/>
-  <use href="#panel" fill="url(#purple)" stroke="url(#rim)" stroke-width="1.5"/>
-  <rect x="18" y="18" width="444" height="184" rx="16" fill="#080e17" fill-opacity=".76" stroke="url(#rim)" stroke-width="1.2"/>
-  <text x="240" y="111" dominant-baseline="central" text-anchor="middle" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace" font-size="36" font-weight="700" fill="#f0f6ff">Coming Soon</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="268" viewBox="0 0 480 268" role="img" aria-labelledby="title">
+<title id="title">Gurmit147 · Projects · Coming Soon</title>
+<defs>
+  <linearGradient id="rim" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#365c86"/><stop offset="12%" stop-color="#517294"/><stop offset="34%" stop-color="#283f56"/><stop offset="57%" stop-color="#456d7f"/><stop offset="82%" stop-color="#856fb3"/><stop offset="100%" stop-color="#4394b4"/></linearGradient>
+  <linearGradient id="base" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#101721"/><stop offset="48%" stop-color="#111722"/><stop offset="100%" stop-color="#10141d"/></linearGradient>
+  <linearGradient id="edge" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#5b87ae"/><stop offset="25%" stop-color="#354e6b"/><stop offset="68%" stop-color="#233549"/><stop offset="100%" stop-color="#4e6c88"/></linearGradient>
+  <radialGradient id="blueLight" cx="18%" cy="7%" r="31%"><stop stop-color="#448cff" stop-opacity="0.52"/><stop offset="0.54" stop-color="#448cff" stop-opacity="0.2"/><stop offset="1" stop-color="#448cff" stop-opacity="0"/></radialGradient>
+  <radialGradient id="greenLight" cx="76%" cy="23%" r="32%"><stop stop-color="#2bb670" stop-opacity="0.29"/><stop offset="0.54" stop-color="#2bb670" stop-opacity="0.11"/><stop offset="1" stop-color="#2bb670" stop-opacity="0"/></radialGradient>
+  <radialGradient id="violetLight" cx="66%" cy="109%" r="37%"><stop stop-color="#ab63ff" stop-opacity="0.5"/><stop offset="0.54" stop-color="#ab63ff" stop-opacity="0.2"/><stop offset="1" stop-color="#ab63ff" stop-opacity="0"/></radialGradient>
+  <radialGradient id="aquaLight" cx="101%" cy="99%" r="31%"><stop stop-color="#32c4f4" stop-opacity="0.37"/><stop offset="0.54" stop-color="#32c4f4" stop-opacity="0.14"/><stop offset="1" stop-color="#32c4f4" stop-opacity="0"/></radialGradient>
+  <radialGradient id="lamp" cx="50%" cy="50%" r="50%"><stop stop-color="#65baff" stop-opacity="0.65"/><stop offset="0.54" stop-color="#65baff" stop-opacity="0.25"/><stop offset="1" stop-color="#65baff" stop-opacity="0"/></radialGradient>
+  
+  <style>
+    .cursor{animation:blink 1.3s ease-in-out infinite}
+    .spinner{animation:turn 2.7s linear infinite; transform-origin:0 0}
+    @keyframes blink{0%,30%,100%{opacity:1}60%,78%{opacity:.08}}
+    @keyframes turn{to{transform:rotate(360deg)}}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+</defs>
+<rect x="1" y="1" width="478" height="266" rx="26" fill="url(#base)"/>
+<rect x="1" y="1" width="478" height="266" rx="26" fill="url(#blueLight)"/>
+<rect x="1" y="1" width="478" height="266" rx="26" fill="url(#greenLight)"/>
+<rect x="1" y="1" width="478" height="266" rx="26" fill="url(#violetLight)"/>
+<rect x="1" y="1" width="478" height="266" rx="26" fill="url(#aquaLight)"/>
+<rect x="1" y="1" width="478" height="266" rx="26" fill="none" stroke="url(#rim)" stroke-width="1.5"/>
+<rect x="3" y="3" width="474" height="262" rx="24" fill="none" stroke="#93d5ff" stroke-width=".6" opacity=".10"/>
+<g transform="translate(20 21) scale(0.8333333333333334)"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z" fill="none" stroke="#76baff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" /></g><text x="50" y="37" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="17" font-weight="700" fill="#76baff" text-anchor="start" letter-spacing="1.65" >PROJECTS_LIST</text>
+<text x="459" y="37" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="15.5" font-weight="500" fill="#abbdd2" text-anchor="end">./projects.sh --all</text>
+<path d="M18 51H462" stroke="#51718b" stroke-width="1.1" opacity=".7"/>
+<g transform="translate(18 66)" ><rect x="0" y="5" width="444" height="184" rx="16" fill="#060914" stroke="none" stroke-width="0" opacity=".22"/><rect x="0" y="0" width="444" height="184" rx="16" fill="#080e17" stroke="url(#edge)" stroke-width="1.35" fill-opacity="0.72"/><path d="M16 1h111" fill="none" stroke="#89bffa" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round" opacity=".21"/><path d="M1 38H443" fill="none" stroke="#37506e" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity=".8"/>
+<g transform="translate(19 9) scale(0.8333333333333334)"><path d="m4 6 6 6-6 6m9 0h7" fill="none" stroke="#91aecb" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" /></g><text x="48" y="24" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="14" font-weight="500" fill="#abbdd2" text-anchor="start" letter-spacing="0" >Gurmit147 / projects</text>
+<circle cx="420" cy="19" r="10" fill="url(#lamp)"/><circle cx="420" cy="19" r="3.4" fill="#8ac9ff"/>
+<g transform="translate(94 111)">
+  <circle r="32" fill="#58aeff" opacity=".05"/>
+  <circle r="21" fill="none" stroke="#25344a" stroke-width="5.5"/>
+  <g class="spinner"><circle r="21" fill="none" stroke="#58aeff" stroke-width="5.5" stroke-linecap="round" stroke-dasharray="87 45" transform="rotate(-100)"/></g>
+</g>
+<text x="143" y="121" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-weight="700" font-size="31" fill="#f0f6ff" letter-spacing="-.5">Coming Soon<tspan class="cursor" fill="#58aeff">_</tspan></text>
+</g>
 </svg>
