@@ -93,17 +93,7 @@
           <text x="68.5" y="82" fill="#f9eef0" font-family="Inter, -apple-system, Segoe UI, Arial, sans-serif" font-size="16.5" font-weight="700" text-anchor="middle">C++</text>
         </g>
       </g>
-<g transform="translate(261.5 185)">
-        <g class="lift" style="animation-delay:-3.345s" >
-          <rect x="0" y="0" rx="13" width="137" height="102" fill="url(#surface)" stroke="#613636" stroke-opacity=".34"/>
-          <g class="lit" style="animation-delay:-3.345s" >
-            <rect x=".8" y=".8" rx="12" width="135.4" height="100.4" fill="#b38aff" fill-opacity=".07" stroke="#b38aff" stroke-opacity=".83" stroke-width="1.6"/>
-            <rect x="54.5" y=".3" rx="1.5" width="28" height="2.6" fill="#b38aff" />
-          </g>
-          <g transform="translate(45.5 13) scale(0.71875)"><path d="M5 5H59L31.5 32 59 59H5Z" fill="url(#kotlin)"/></g>
-          <text x="68.5" y="82" fill="#f9eef0" font-family="Inter, -apple-system, Segoe UI, Arial, sans-serif" font-size="16.5" font-weight="700" text-anchor="middle">Kotlin</text>
-        </g>
-      </g>
+
 <g transform="translate(411.5 185)">
         <g class="lift" style="animation-delay:-2.509s" >
           <rect x="0" y="0" rx="13" width="137" height="102" fill="url(#surface)" stroke="#613636" stroke-opacity=".34"/>
