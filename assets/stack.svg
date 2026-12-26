@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="312" viewBox="0 0 960 312" role="img">
   <title>My stack · 11 technologies</title>
-  <desc>Python, HTML, JavaScript, CSS, Visual Basic, Java, C++, Kotlin, PHP, Jupyter, TypeScript</desc>
+  <desc>Python, HTML, JavaScript, CSS, Visual Basic, Java, C++, PHP, Jupyter, TypeScript</desc>
   <defs>
     <linearGradient id="surface" x2=".35" y2="1"><stop stop-color="#271719"/><stop offset="1" stop-color="#190f13"/></linearGradient>
     <linearGradient id="frame" x2=".98" y2=".32"><stop stop-color="#1a0e12"/><stop offset=".49" stop-color="#0e090e"/><stop offset="1" stop-color="#150b11"/></linearGradient>
