@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="220" viewBox="0 0 480 220" role="img" aria-labelledby="title">
+  <title id="title">Coming Soon</title>
+  <defs>
+    <linearGradient id="rim" x2="1" y2="1">
+      <stop stop-color="#598ac4"/><stop offset=".5" stop-color="#304758"/>
+      <stop offset=".85" stop-color="#8063af"/><stop offset="1" stop-color="#4696b5"/>
+    </linearGradient>
+    <radialGradient id="blue" cx=".18" cy=".07" r=".46">
+      <stop stop-color="#448cff" stop-opacity=".51"/><stop offset="1" stop-color="#448cff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="teal" cx=".8" cy=".21" r=".46">
+      <stop stop-color="#2abe88" stop-opacity=".26"/><stop offset="1" stop-color="#22b98b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="purple" cx=".68" cy="1" r=".5">
+      <stop stop-color="#ac64ff" stop-opacity=".46"/><stop offset="1" stop-color="#ac64ff" stop-opacity="0"/>
+    </radialGradient>
+    <rect id="panel" x="1" y="1" width="478" height="218" rx="22"/>
+  </defs>
+  <use href="#panel" fill="#101621"/>
+  <use href="#panel" fill="url(#blue)"/>
+  <use href="#panel" fill="url(#teal)"/>
+  <use href="#panel" fill="url(#purple)" stroke="url(#rim)" stroke-width="1.5"/>
+  <rect x="18" y="18" width="444" height="184" rx="16" fill="#080e17" fill-opacity=".76" stroke="url(#rim)" stroke-width="1.2"/>
+  <text x="240" y="111" dominant-baseline="central" text-anchor="middle" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace" font-size="36" font-weight="700" fill="#f0f6ff">Coming Soon</text>
+</svg>
